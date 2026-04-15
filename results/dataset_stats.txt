@@ -1,0 +1,36 @@
+
+╔══════════════════════════════════════════════════════╗
+║           ADAPTIVE NLP — DATASET STATS              ║
+╠══════════════════════════════════════════════════════╣
+║  Slang lexicon entries         :     147              ║
+║  Original example sentences    :    1176              ║
+║  Augmented sentences           :     588              ║
+║  Multi-slang sentences         :      40              ║
+║  Negative (non-slang) examples :     124              ║
+╠══════════════════════════════════════════════════════╣
+║  TOTAL labeled sentences       :    1928              ║
+║  BIO-tagged tokens             :    6467              ║
+║  Normalization pairs           :    1764              ║
+║  Temporal stream records       :    1764              ║
+║  Temporal batches (eras)       :      14              ║
+╠══════════════════════════════════════════════════════╣
+║  Train / Val / Test split                           ║
+║    Train                       :    1349              ║
+║    Val                         :     289              ║
+║    Test                        :     290              ║
+╠══════════════════════════════════════════════════════╣
+║  Slang categories              :      44              ║
+║  Eras covered                  : 2010 – 2023      ║
+╚══════════════════════════════════════════════════════╝
+
+Files:
+  slang_lexicon_full.csv
+  bio_tagged_sentences_full.csv
+  normalization_pairs_full.csv
+  continual_stream_full.jsonl
+  augmented_sentences.csv
+  negative_examples.csv
+  multi_slang_sentences.csv
+  dataset_splits/train_full.json
+  dataset_splits/val_full.json
+  dataset_splits/test_full.json

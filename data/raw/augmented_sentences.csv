@@ -1,0 +1,589 @@
+aug_id,sentence,slang_term,normalized,category,era,is_augmented
+0,We used 'swag' three times in one sentence.,swag,style/confidence,fashion,2010,True
+1,We said the vibe was giving swag.,swag,style/confidence,fashion,2010,True
+2,Nobody told They that swag was the vibe.,swag,style/confidence,fashion,2010,True
+3,The group chat went crazy over the swag behavior.,swag,style/confidence,fashion,2010,True
+4,Her sister said the vibe was giving YOLO.,YOLO,you only live once,attitude,2011,True
+5,People keep saying YOLO but She disagree.,YOLO,you only live once,attitude,2011,True
+6,Her sister are fully in the YOLO era.,YOLO,you only live once,attitude,2011,True
+7,The group chat went crazy over the YOLO behavior.,YOLO,you only live once,attitude,2011,True
+8,The whole vibe was giving bae no cap.,bae,significant other/darling,relationship,2012,True
+9,Nobody told Everyone that bae was the vibe.,bae,significant other/darling,relationship,2012,True
+10,Everyone said the vibe was giving bae.,bae,significant other/darling,relationship,2012,True
+11,The comment section called it bae and moved on.,bae,significant other/darling,relationship,2012,True
+12,His coach used 'feels' three times in one sentence.,feels,emotions,emotion,2012,True
+13,People keep saying feels but The team disagree.,feels,emotions,emotion,2012,True
+14,When His coach walked in it was pure feels energy.,feels,emotions,emotion,2012,True
+15,Someone called it feels and everyone agreed.,feels,emotions,emotion,2012,True
+16,When His coach walked in it was pure on fleek energy.,on fleek,perfectly done,praise,2014,True
+17,People keep saying on fleek but His coach disagree.,on fleek,perfectly done,praise,2014,True
+18,His coach admitted the behavior was on fleek.,on fleek,perfectly done,praise,2014,True
+19,Everything about that moment screamed on fleek.,on fleek,perfectly done,praise,2014,True
+20,Everything about that moment screamed squad.,squad,friend group,social_group,2014,True
+21,People keep saying squad but I disagree.,squad,friend group,social_group,2014,True
+22,The group chat went crazy over the squad behavior.,squad,friend group,social_group,2014,True
+23,I used 'squad' three times in one sentence.,squad,friend group,social_group,2014,True
+24,The whole energy was squad goals and His coach loved it.,squad goals,ideal friendship group,aspiration,2014,True
+25,His coach are fully in the squad goals era.,squad goals,ideal friendship group,aspiration,2014,True
+26,Nobody told They that squad goals was the vibe.,squad goals,ideal friendship group,aspiration,2014,True
+27,People keep saying squad goals but They disagree.,squad goals,ideal friendship group,aspiration,2014,True
+28,Nobody told She that basic was the vibe.,basic,mainstream/unoriginal,insult,2012,True
+29,We admitted the behavior was basic.,basic,mainstream/unoriginal,insult,2012,True
+30,The group chat went crazy over the basic behavior.,basic,mainstream/unoriginal,insult,2012,True
+31,We dropped 'basic' and the crowd lost it.,basic,mainstream/unoriginal,insult,2012,True
+32,People keep saying thirsty but Everyone disagree.,thirsty,desperate for attention,behavior_descriptor,2012,True
+33,My friend are fully in the thirsty era.,thirsty,desperate for attention,behavior_descriptor,2012,True
+34,Everyone dropped 'thirsty' and the crowd lost it.,thirsty,desperate for attention,behavior_descriptor,2012,True
+35,The whole vibe was giving thirsty no cap.,thirsty,desperate for attention,behavior_descriptor,2012,True
+36,The group chat went crazy over the fomo behavior.,fomo,fear of missing out,emotion,2013,True
+37,Everyone admitted the behavior was fomo.,fomo,fear of missing out,emotion,2013,True
+38,The whole vibe was giving fomo no cap.,fomo,fear of missing out,emotion,2013,True
+39,Nobody told His coach that fomo was the vibe.,fomo,fear of missing out,emotion,2013,True
+40,Social media said it was shade and they were right.,shade,subtle insult,social_act,2013,True
+41,They have been on a shade streak lately.,shade,subtle insult,social_act,2013,True
+42,People keep saying shade but He disagree.,shade,subtle insult,social_act,2013,True
+43,They honestly think shade is valid.,shade,subtle insult,social_act,2013,True
+44,When Her sister walked in it was pure throw shade energy.,throw shade,subtly insult,social_act,2013,True
+45,Nothing was more throw shade than that performance.,throw shade,subtly insult,social_act,2013,True
+46,Social media said it was throw shade and they were right.,throw shade,subtly insult,social_act,2013,True
+47,Nobody told Her sister that throw shade was the vibe.,throw shade,subtly insult,social_act,2013,True
+48,Everything about that moment screamed extra.,extra,exaggerated/over-the-top,behavior_descriptor,2013,True
+49,The internet called She extra overnight.,extra,exaggerated/over-the-top,behavior_descriptor,2013,True
+50,The comment section called it extra and moved on.,extra,exaggerated/over-the-top,behavior_descriptor,2013,True
+51,Nothing was more extra than that performance.,extra,exaggerated/over-the-top,behavior_descriptor,2013,True
+52,That whole situation was dead fr.,dead,extremely amused/shocked,exclamation,2014,True
+53,The whole energy was dead and She loved it.,dead,extremely amused/shocked,exclamation,2014,True
+54,The comment section called it dead and moved on.,dead,extremely amused/shocked,exclamation,2014,True
+55,Social media said it was dead and they were right.,dead,extremely amused/shocked,exclamation,2014,True
+56,Everything about that moment screamed goals.,goals,aspirational,aspiration,2014,True
+57,The group chat went crazy over the goals behavior.,goals,aspirational,aspiration,2014,True
+58,His coach honestly think goals is valid.,goals,aspirational,aspiration,2014,True
+59,The whole vibe was giving goals no cap.,goals,aspirational,aspiration,2014,True
+60,That whole situation was lit fr.,lit,exciting/excellent,positive_sentiment,2015,True
+61,I have been on a lit streak lately.,lit,exciting/excellent,positive_sentiment,2015,True
+62,I admitted the behavior was lit.,lit,exciting/excellent,positive_sentiment,2015,True
+63,The comment section called it lit and moved on.,lit,exciting/excellent,positive_sentiment,2015,True
+64,When My friend walked in it was pure fire energy.,fire,excellent,positive_sentiment,2014,True
+65,The whole energy was fire and My friend loved it.,fire,excellent,positive_sentiment,2014,True
+66,Nothing was more fire than that performance.,fire,excellent,positive_sentiment,2014,True
+67,Social media said it was fire and they were right.,fire,excellent,positive_sentiment,2014,True
+68,His coach said the vibe was giving salty.,salty,bitter/upset,negative_sentiment,2013,True
+69,The whole vibe was giving salty no cap.,salty,bitter/upset,negative_sentiment,2013,True
+70,His coach admitted the behavior was salty.,salty,bitter/upset,negative_sentiment,2013,True
+71,The group chat went crazy over the salty behavior.,salty,bitter/upset,negative_sentiment,2013,True
+72,People keep saying pressed but We disagree.,pressed,stressed/upset,negative_sentiment,2015,True
+73,We honestly think pressed is valid.,pressed,stressed/upset,negative_sentiment,2015,True
+74,Her sister dropped 'pressed' and the crowd lost it.,pressed,stressed/upset,negative_sentiment,2015,True
+75,Someone called it pressed and everyone agreed.,pressed,stressed/upset,negative_sentiment,2015,True
+76,The whole vibe was giving cap no cap.,cap,lie,truth_assertion,2017,True
+77,Someone called it cap and everyone agreed.,cap,lie,truth_assertion,2017,True
+78,My friend have been on a cap streak lately.,cap,lie,truth_assertion,2017,True
+79,The group chat went crazy over the cap behavior.,cap,lie,truth_assertion,2017,True
+80,The whole energy was no cap and She loved it.,no cap,honestly/for real,truth_assertion,2017,True
+81,The internet called He no cap overnight.,no cap,honestly/for real,truth_assertion,2017,True
+82,The whole vibe was giving no cap no cap.,no cap,honestly/for real,truth_assertion,2017,True
+83,Nothing was more no cap than that performance.,no cap,honestly/for real,truth_assertion,2017,True
+84,The group chat went crazy over the bet behavior.,bet,okay/agreed,agreement,2016,True
+85,Everyone are fully in the bet era.,bet,okay/agreed,agreement,2016,True
+86,The whole vibe was giving bet no cap.,bet,okay/agreed,agreement,2016,True
+87,Nothing was more bet than that performance.,bet,okay/agreed,agreement,2016,True
+88,People keep saying slaps but She disagree.,slaps,sounds excellent,positive_sentiment,2018,True
+89,Nothing was more slaps than that performance.,slaps,sounds excellent,positive_sentiment,2018,True
+90,She admitted the behavior was slaps.,slaps,sounds excellent,positive_sentiment,2018,True
+91,She used 'slaps' three times in one sentence.,slaps,sounds excellent,positive_sentiment,2018,True
+92,The internet called Everyone bussin overnight.,bussin,extremely good,positive_sentiment,2020,True
+93,She have been on a bussin streak lately.,bussin,extremely good,positive_sentiment,2020,True
+94,The whole vibe was giving bussin no cap.,bussin,extremely good,positive_sentiment,2020,True
+95,She are fully in the bussin era.,bussin,extremely good,positive_sentiment,2020,True
+96,Nobody told Her sister that rizz was the vibe.,rizz,charm/charisma,social_skill,2022,True
+97,Nothing was more rizz than that performance.,rizz,charm/charisma,social_skill,2022,True
+98,Everything about that moment screamed rizz.,rizz,charm/charisma,social_skill,2022,True
+99,The internet called Her sister rizz overnight.,rizz,charm/charisma,social_skill,2022,True
+100,The team honestly think mid is valid.,mid,mediocre,negative_sentiment,2021,True
+101,The whole vibe was giving mid no cap.,mid,mediocre,negative_sentiment,2021,True
+102,The team admitted the behavior was mid.,mid,mediocre,negative_sentiment,2021,True
+103,Someone called it mid and everyone agreed.,mid,mediocre,negative_sentiment,2021,True
+104,Social media said it was sus and they were right.,sus,suspicious,behavior_descriptor,2020,True
+105,People keep saying sus but He disagree.,sus,suspicious,behavior_descriptor,2020,True
+106,The comment section called it sus and moved on.,sus,suspicious,behavior_descriptor,2020,True
+107,The whole vibe was giving sus no cap.,sus,suspicious,behavior_descriptor,2020,True
+108,The whole vibe was giving simp no cap.,simp,excessively devoted person,relationship,2019,True
+109,Her sister honestly think simp is valid.,simp,excessively devoted person,relationship,2019,True
+110,People keep saying simp but His coach disagree.,simp,excessively devoted person,relationship,2019,True
+111,The internet called Her sister simp overnight.,simp,excessively devoted person,relationship,2019,True
+112,The group chat went crazy over the ghosting behavior.,ghosting,suddenly ignoring,relationship,2015,True
+113,Nobody told I that ghosting was the vibe.,ghosting,suddenly ignoring,relationship,2015,True
+114,When I walked in it was pure ghosting energy.,ghosting,suddenly ignoring,relationship,2015,True
+115,That whole situation was ghosting fr.,ghosting,suddenly ignoring,relationship,2015,True
+116,Someone called it situationship and everyone agreed.,situationship,undefined relationship,relationship,2022,True
+117,The whole vibe was giving situationship no cap.,situationship,undefined relationship,relationship,2022,True
+118,We used 'situationship' three times in one sentence.,situationship,undefined relationship,relationship,2022,True
+119,People keep saying situationship but Her sister disagree.,situationship,undefined relationship,relationship,2022,True
+120,The group chat went crazy over the talking stage behavior.,talking stage,early dating phase,relationship,2020,True
+121,The whole energy was talking stage and My friend loved it.,talking stage,early dating phase,relationship,2020,True
+122,Everything about that moment screamed talking stage.,talking stage,early dating phase,relationship,2020,True
+123,The comment section called it talking stage and moved on.,talking stage,early dating phase,relationship,2020,True
+124,That whole situation was ick fr.,ick,sudden repulsion,relationship,2022,True
+125,Nobody told They that ick was the vibe.,ick,sudden repulsion,relationship,2022,True
+126,Her sister used 'ick' three times in one sentence.,ick,sudden repulsion,relationship,2022,True
+127,They admitted the behavior was ick.,ick,sudden repulsion,relationship,2022,True
+128,I are fully in the red flag era.,red flag,warning sign,relationship,2020,True
+129,Nobody told She that red flag was the vibe.,red flag,warning sign,relationship,2020,True
+130,Social media said it was red flag and they were right.,red flag,warning sign,relationship,2020,True
+131,I have been on a red flag streak lately.,red flag,warning sign,relationship,2020,True
+132,My friend said the vibe was giving green flag.,green flag,positive sign,relationship,2021,True
+133,They dropped 'green flag' and the crowd lost it.,green flag,positive sign,relationship,2021,True
+134,That whole situation was green flag fr.,green flag,positive sign,relationship,2021,True
+135,Nobody told They that green flag was the vibe.,green flag,positive sign,relationship,2021,True
+136,That whole situation was clout fr.,clout,social influence,social_media,2016,True
+137,Her sister admitted the behavior was clout.,clout,social influence,social_media,2016,True
+138,His coach honestly think clout is valid.,clout,social influence,social_media,2016,True
+139,The whole energy was clout and His coach loved it.,clout,social influence,social_media,2016,True
+140,Everything about that moment screamed stan.,stan,obsessive fan,fandom,2017,True
+141,The whole energy was stan and His coach loved it.,stan,obsessive fan,fandom,2017,True
+142,His coach honestly think stan is valid.,stan,obsessive fan,fandom,2017,True
+143,The whole vibe was giving stan no cap.,stan,obsessive fan,fandom,2017,True
+144,The group chat went crazy over the tea behavior.,tea,gossip,social_media,2017,True
+145,The comment section called it tea and moved on.,tea,gossip,social_media,2017,True
+146,The whole vibe was giving tea no cap.,tea,gossip,social_media,2017,True
+147,The internet called They tea overnight.,tea,gossip,social_media,2017,True
+148,The comment section called it receipts and moved on.,receipts,evidence/proof,truth_assertion,2016,True
+149,We used 'receipts' three times in one sentence.,receipts,evidence/proof,truth_assertion,2016,True
+150,When We walked in it was pure receipts energy.,receipts,evidence/proof,truth_assertion,2016,True
+151,We honestly think receipts is valid.,receipts,evidence/proof,truth_assertion,2016,True
+152,The group chat went crazy over the cancel culture behavior.,cancel culture,public boycotting,social_act,2018,True
+153,Someone called it cancel culture and everyone agreed.,cancel culture,public boycotting,social_act,2018,True
+154,The team said the vibe was giving cancel culture.,cancel culture,public boycotting,social_act,2018,True
+155,The team are fully in the cancel culture era.,cancel culture,public boycotting,social_act,2018,True
+156,Social media said it was woke and they were right.,woke,socially aware,social_awareness,2014,True
+157,When She walked in it was pure woke energy.,woke,socially aware,social_awareness,2014,True
+158,He admitted the behavior was woke.,woke,socially aware,social_awareness,2014,True
+159,She dropped 'woke' and the crowd lost it.,woke,socially aware,social_awareness,2014,True
+160,Everyone used 'deadass' three times in one sentence.,deadass,seriously,truth_assertion,2015,True
+161,The internet called Her sister deadass overnight.,deadass,seriously,truth_assertion,2015,True
+162,The whole energy was deadass and Everyone loved it.,deadass,seriously,truth_assertion,2015,True
+163,Her sister dropped 'deadass' and the crowd lost it.,deadass,seriously,truth_assertion,2015,True
+164,We honestly think on god is valid.,on god,I swear,truth_assertion,2018,True
+165,The internet called We on god overnight.,on god,I swear,truth_assertion,2018,True
+166,Her sister said the vibe was giving on god.,on god,I swear,truth_assertion,2018,True
+167,Social media said it was on god and they were right.,on god,I swear,truth_assertion,2018,True
+168,Someone called it bruh and everyone agreed.,bruh,dude/wow,exclamation,2015,True
+169,I dropped 'bruh' and the crowd lost it.,bruh,dude/wow,exclamation,2015,True
+170,I used 'bruh' three times in one sentence.,bruh,dude/wow,exclamation,2015,True
+171,Everything about that moment screamed bruh.,bruh,dude/wow,exclamation,2015,True
+172,They admitted the behavior was flex.,flex,show off,social_act,2016,True
+173,That whole situation was flex fr.,flex,show off,social_act,2016,True
+174,Everyone are fully in the flex era.,flex,show off,social_act,2016,True
+175,The internet called They flex overnight.,flex,show off,social_act,2016,True
+176,Everything about that moment screamed drip.,drip,stylish outfit,fashion,2018,True
+177,My friend are fully in the drip era.,drip,stylish outfit,fashion,2018,True
+178,The internet called His coach drip overnight.,drip,stylish outfit,fashion,2018,True
+179,My friend dropped 'drip' and the crowd lost it.,drip,stylish outfit,fashion,2018,True
+180,People keep saying doomscrolling but We disagree.,doomscrolling,endlessly browsing bad news,digital_behavior,2020,True
+181,Everything about that moment screamed doomscrolling.,doomscrolling,endlessly browsing bad news,digital_behavior,2020,True
+182,Social media said it was doomscrolling and they were right.,doomscrolling,endlessly browsing bad news,digital_behavior,2020,True
+183,He dropped 'doomscrolling' and the crowd lost it.,doomscrolling,endlessly browsing bad news,digital_behavior,2020,True
+184,He said the vibe was giving delulu.,delulu,delusional,behavior_descriptor,2023,True
+185,He honestly think delulu is valid.,delulu,delusional,behavior_descriptor,2023,True
+186,The group chat went crazy over the delulu behavior.,delulu,delusional,behavior_descriptor,2023,True
+187,He have been on a delulu streak lately.,delulu,delusional,behavior_descriptor,2023,True
+188,He have been on a NPC streak lately.,NPC,mindless person,insult,2022,True
+189,When She walked in it was pure NPC energy.,NPC,mindless person,insult,2022,True
+190,The group chat went crazy over the NPC behavior.,NPC,mindless person,insult,2022,True
+191,That whole situation was NPC fr.,NPC,mindless person,insult,2022,True
+192,They honestly think touch grass is valid.,touch grass,go outside,advice,2021,True
+193,They admitted the behavior was touch grass.,touch grass,go outside,advice,2021,True
+194,The group chat went crazy over the touch grass behavior.,touch grass,go outside,advice,2021,True
+195,They used 'touch grass' three times in one sentence.,touch grass,go outside,advice,2021,True
+196,My friend admitted the behavior was W.,W,win/victory,positive_sentiment,2018,True
+197,Nothing was more W than that performance.,W,win/victory,positive_sentiment,2018,True
+198,The comment section called it W and moved on.,W,win/victory,positive_sentiment,2018,True
+199,My friend have been on a W streak lately.,W,win/victory,positive_sentiment,2018,True
+200,Nobody told I that L was the vibe.,L,loss/failure,negative_sentiment,2018,True
+201,Nothing was more L than that performance.,L,loss/failure,negative_sentiment,2018,True
+202,People keep saying L but We disagree.,L,loss/failure,negative_sentiment,2018,True
+203,Everything about that moment screamed L.,L,loss/failure,negative_sentiment,2018,True
+204,That whole situation was based fr.,based,admirably authentic,positive_sentiment,2020,True
+205,The group chat went crazy over the based behavior.,based,admirably authentic,positive_sentiment,2020,True
+206,When He walked in it was pure based energy.,based,admirably authentic,positive_sentiment,2020,True
+207,Someone called it based and everyone agreed.,based,admirably authentic,positive_sentiment,2020,True
+208,The internet called She lowkey overnight.,lowkey,somewhat/quietly,degree_modifier,2014,True
+209,She honestly think lowkey is valid.,lowkey,somewhat/quietly,degree_modifier,2014,True
+210,Everyone are fully in the lowkey era.,lowkey,somewhat/quietly,degree_modifier,2014,True
+211,Someone called it lowkey and everyone agreed.,lowkey,somewhat/quietly,degree_modifier,2014,True
+212,Everything about that moment screamed highkey.,highkey,very much/openly,degree_modifier,2016,True
+213,When We walked in it was pure highkey energy.,highkey,very much/openly,degree_modifier,2016,True
+214,The internet called We highkey overnight.,highkey,very much/openly,degree_modifier,2016,True
+215,The group chat went crazy over the highkey behavior.,highkey,very much/openly,degree_modifier,2016,True
+216,When My friend walked in it was pure ngl energy.,ngl,not going to lie,truth_assertion,2015,True
+217,They dropped 'ngl' and the crowd lost it.,ngl,not going to lie,truth_assertion,2015,True
+218,Someone called it ngl and everyone agreed.,ngl,not going to lie,truth_assertion,2015,True
+219,The comment section called it ngl and moved on.,ngl,not going to lie,truth_assertion,2015,True
+220,The internet called I fr overnight.,fr,for real,truth_assertion,2016,True
+221,That whole situation was fr fr.,fr,for real,truth_assertion,2016,True
+222,Nothing was more fr than that performance.,fr,for real,truth_assertion,2016,True
+223,The comment section called it fr and moved on.,fr,for real,truth_assertion,2016,True
+224,Everyone dropped 'glow up' and the crowd lost it.,glow up,positive transformation,transformation,2013,True
+225,Someone called it glow up and everyone agreed.,glow up,positive transformation,transformation,2013,True
+226,When Everyone walked in it was pure glow up energy.,glow up,positive transformation,transformation,2013,True
+227,Nobody told Everyone that glow up was the vibe.,glow up,positive transformation,transformation,2013,True
+228,The whole energy was era and She loved it.,era,personal life phase,life_phase,2022,True
+229,The group chat went crazy over the era behavior.,era,personal life phase,life_phase,2022,True
+230,People keep saying era but She disagree.,era,personal life phase,life_phase,2022,True
+231,She honestly think era is valid.,era,personal life phase,life_phase,2022,True
+232,That whole situation was vibe check fr.,vibe check,assess the mood,social_act,2019,True
+233,My friend have been on a vibe check streak lately.,vibe check,assess the mood,social_act,2019,True
+234,My friend used 'vibe check' three times in one sentence.,vibe check,assess the mood,social_act,2019,True
+235,My friend are fully in the vibe check era.,vibe check,assess the mood,social_act,2019,True
+236,Everything about that moment screamed slay.,slay,perform impressively,praise,2013,True
+237,His coach used 'slay' three times in one sentence.,slay,perform impressively,praise,2013,True
+238,His coach said the vibe was giving slay.,slay,perform impressively,praise,2013,True
+239,Someone called it slay and everyone agreed.,slay,perform impressively,praise,2013,True
+240,Her sister used 'ate' three times in one sentence.,ate,performed excellently,praise,2020,True
+241,Everything about that moment screamed ate.,ate,performed excellently,praise,2020,True
+242,Someone called it ate and everyone agreed.,ate,performed excellently,praise,2020,True
+243,Her sister honestly think ate is valid.,ate,performed excellently,praise,2020,True
+244,The team said the vibe was giving left no crumbs.,left no crumbs,left nothing to improve,praise,2021,True
+245,The internet called Everyone left no crumbs overnight.,left no crumbs,left nothing to improve,praise,2021,True
+246,The team have been on a left no crumbs streak lately.,left no crumbs,left nothing to improve,praise,2021,True
+247,Everyone used 'left no crumbs' three times in one sentence.,left no crumbs,left nothing to improve,praise,2021,True
+248,Social media said it was main character and they were right.,main character,acting as protagonist,social_role,2020,True
+249,Nobody told Everyone that main character was the vibe.,main character,acting as protagonist,social_role,2020,True
+250,My friend admitted the behavior was main character.,main character,acting as protagonist,social_role,2020,True
+251,My friend have been on a main character streak lately.,main character,acting as protagonist,social_role,2020,True
+252,Nobody told Everyone that understood the assignment was the vibe.,understood the assignment,performed perfectly,praise,2021,True
+253,Nothing was more understood the assignment than that performance.,understood the assignment,performed perfectly,praise,2021,True
+254,The group chat went crazy over the understood the assignment behavior.,understood the assignment,performed perfectly,praise,2021,True
+255,The whole vibe was giving understood the assignment no cap.,understood the assignment,performed perfectly,praise,2021,True
+256,The comment section called it it's giving and moved on.,it's giving,it reminds me of,descriptor,2021,True
+257,The team have been on a it's giving streak lately.,it's giving,it reminds me of,descriptor,2021,True
+258,I are fully in the it's giving era.,it's giving,it reminds me of,descriptor,2021,True
+259,The whole energy was it's giving and I loved it.,it's giving,it reminds me of,descriptor,2021,True
+260,People keep saying hits different but We disagree.,hits different,feels uniquely special,positive_sentiment,2019,True
+261,The group chat went crazy over the hits different behavior.,hits different,feels uniquely special,positive_sentiment,2019,True
+262,The internet called We hits different overnight.,hits different,feels uniquely special,positive_sentiment,2019,True
+263,Her sister have been on a hits different streak lately.,hits different,feels uniquely special,positive_sentiment,2019,True
+264,People keep saying rent free but I disagree.,rent free,always on my mind,mental_state,2020,True
+265,Everything about that moment screamed rent free.,rent free,always on my mind,mental_state,2020,True
+266,The group chat went crazy over the rent free behavior.,rent free,always on my mind,mental_state,2020,True
+267,When I walked in it was pure rent free energy.,rent free,always on my mind,mental_state,2020,True
+268,His coach admitted the behavior was periodt.,periodt,period/end of discussion,emphasis,2019,True
+269,I dropped 'periodt' and the crowd lost it.,periodt,period/end of discussion,emphasis,2019,True
+270,The whole energy was periodt and I loved it.,periodt,period/end of discussion,emphasis,2019,True
+271,Nothing was more periodt than that performance.,periodt,period/end of discussion,emphasis,2019,True
+272,His coach dropped 'caught feelings' and the crowd lost it.,caught feelings,developed romantic feelings,relationship,2015,True
+273,His coach used 'caught feelings' three times in one sentence.,caught feelings,developed romantic feelings,relationship,2015,True
+274,His coach admitted the behavior was caught feelings.,caught feelings,developed romantic feelings,relationship,2015,True
+275,The comment section called it caught feelings and moved on.,caught feelings,developed romantic feelings,relationship,2015,True
+276,They are fully in the gassed era.,gassed,overly hyped/flattered,positive_sentiment,2018,True
+277,Everything about that moment screamed gassed.,gassed,overly hyped/flattered,positive_sentiment,2018,True
+278,The group chat went crazy over the gassed behavior.,gassed,overly hyped/flattered,positive_sentiment,2018,True
+279,The whole energy was gassed and They loved it.,gassed,overly hyped/flattered,positive_sentiment,2018,True
+280,My friend honestly think clapped back is valid.,clapped back,responded sharply,social_act,2017,True
+281,He admitted the behavior was clapped back.,clapped back,responded sharply,social_act,2017,True
+282,Everything about that moment screamed clapped back.,clapped back,responded sharply,social_act,2017,True
+283,That whole situation was clapped back fr.,clapped back,responded sharply,social_act,2017,True
+284,Nothing was more main character energy than that performance.,main character energy,protagonist energy,social_role,2021,True
+285,I dropped 'main character energy' and the crowd lost it.,main character energy,protagonist energy,social_role,2021,True
+286,The comment section called it main character energy and moved on.,main character energy,protagonist energy,social_role,2021,True
+287,My friend honestly think main character energy is valid.,main character energy,protagonist energy,social_role,2021,True
+288,People keep saying unalive but They disagree.,unalive,die/kill (euphemism),euphemism,2021,True
+289,The whole vibe was giving unalive no cap.,unalive,die/kill (euphemism),euphemism,2021,True
+290,They honestly think unalive is valid.,unalive,die/kill (euphemism),euphemism,2021,True
+291,That whole situation was unalive fr.,unalive,die/kill (euphemism),euphemism,2021,True
+292,Someone called it caught in 4K and everyone agreed.,caught in 4K,caught red-handed,exposure,2020,True
+293,The group chat went crazy over the caught in 4K behavior.,caught in 4K,caught red-handed,exposure,2020,True
+294,Social media said it was caught in 4K and they were right.,caught in 4K,caught red-handed,exposure,2020,True
+295,When My friend walked in it was pure caught in 4K energy.,caught in 4K,caught red-handed,exposure,2020,True
+296,Someone called it vibe and everyone agreed.,vibe,atmosphere/feeling,descriptor,2015,True
+297,I used 'vibe' three times in one sentence.,vibe,atmosphere/feeling,descriptor,2015,True
+298,I are fully in the vibe era.,vibe,atmosphere/feeling,descriptor,2015,True
+299,I admitted the behavior was vibe.,vibe,atmosphere/feeling,descriptor,2015,True
+300,The comment section called it vibes and moved on.,vibes,good energy,positive_sentiment,2016,True
+301,His coach said the vibe was giving vibes.,vibes,good energy,positive_sentiment,2016,True
+302,The internet called His coach vibes overnight.,vibes,good energy,positive_sentiment,2016,True
+303,Nothing was more vibes than that performance.,vibes,good energy,positive_sentiment,2016,True
+304,Everything about that moment screamed no vibes.,no vibes,bad energy,negative_sentiment,2018,True
+305,Nothing was more no vibes than that performance.,no vibes,bad energy,negative_sentiment,2018,True
+306,People keep saying no vibes but I disagree.,no vibes,bad energy,negative_sentiment,2018,True
+307,The group chat went crazy over the no vibes behavior.,no vibes,bad energy,negative_sentiment,2018,True
+308,Nobody told I that not it was the vibe.,not it,not good/wrong,negative_sentiment,2019,True
+309,That whole situation was not it fr.,not it,not good/wrong,negative_sentiment,2019,True
+310,People keep saying not it but They disagree.,not it,not good/wrong,negative_sentiment,2019,True
+311,I honestly think not it is valid.,not it,not good/wrong,negative_sentiment,2019,True
+312,Everything about that moment screamed it.,it,exactly right,positive_sentiment,2021,True
+313,When Her sister walked in it was pure it energy.,it,exactly right,positive_sentiment,2021,True
+314,Nobody told Her sister that it was the vibe.,it,exactly right,positive_sentiment,2021,True
+315,Social media said it was it and they were right.,it,exactly right,positive_sentiment,2021,True
+316,She dropped 'lowkey snack' and the crowd lost it.,lowkey snack,unexpectedly attractive,compliment,2018,True
+317,Nobody told We that lowkey snack was the vibe.,lowkey snack,unexpectedly attractive,compliment,2018,True
+318,We said the vibe was giving lowkey snack.,lowkey snack,unexpectedly attractive,compliment,2018,True
+319,People keep saying lowkey snack but She disagree.,lowkey snack,unexpectedly attractive,compliment,2018,True
+320,Social media said it was no thoughts head empty and they were right.,no thoughts head empty,mentally blank,humor,2020,True
+321,Nothing was more no thoughts head empty than that performance.,no thoughts head empty,mentally blank,humor,2020,True
+322,Nobody told Everyone that no thoughts head empty was the vibe.,no thoughts head empty,mentally blank,humor,2020,True
+323,The comment section called it no thoughts head empty and moved on.,no thoughts head empty,mentally blank,humor,2020,True
+324,The internet called The team understood overnight.,understood,I see/acknowledged,agreement,2021,True
+325,The team dropped 'understood' and the crowd lost it.,understood,I see/acknowledged,agreement,2021,True
+326,The whole vibe was giving understood no cap.,understood,I see/acknowledged,agreement,2021,True
+327,The team used 'understood' three times in one sentence.,understood,I see/acknowledged,agreement,2021,True
+328,I admitted the behavior was soft life.,soft life,comfortable/luxurious life,lifestyle,2022,True
+329,The team honestly think soft life is valid.,soft life,comfortable/luxurious life,lifestyle,2022,True
+330,Nothing was more soft life than that performance.,soft life,comfortable/luxurious life,lifestyle,2022,True
+331,People keep saying soft life but The team disagree.,soft life,comfortable/luxurious life,lifestyle,2022,True
+332,Her sister admitted the behavior was main character syndrome.,main character syndrome,self-centeredness,behavior_descriptor,2021,True
+333,Nothing was more main character syndrome than that performance.,main character syndrome,self-centeredness,behavior_descriptor,2021,True
+334,The internet called Her sister main character syndrome overnight.,main character syndrome,self-centeredness,behavior_descriptor,2021,True
+335,We honestly think main character syndrome is valid.,main character syndrome,self-centeredness,behavior_descriptor,2021,True
+336,My friend are fully in the villain era era.,villain era,phase of not caring about others,life_phase,2022,True
+337,Nobody told I that villain era was the vibe.,villain era,phase of not caring about others,life_phase,2022,True
+338,I admitted the behavior was villain era.,villain era,phase of not caring about others,life_phase,2022,True
+339,That whole situation was villain era fr.,villain era,phase of not caring about others,life_phase,2022,True
+340,The comment section called it healing era and moved on.,healing era,recovery phase,life_phase,2022,True
+341,Everything about that moment screamed healing era.,healing era,recovery phase,life_phase,2022,True
+342,Her sister admitted the behavior was healing era.,healing era,recovery phase,life_phase,2022,True
+343,Everyone said the vibe was giving healing era.,healing era,recovery phase,life_phase,2022,True
+344,I used 'unbothered' three times in one sentence.,unbothered,completely indifferent,attitude,2017,True
+345,That whole situation was unbothered fr.,unbothered,completely indifferent,attitude,2017,True
+346,I have been on a unbothered streak lately.,unbothered,completely indifferent,attitude,2017,True
+347,Everything about that moment screamed unbothered.,unbothered,completely indifferent,attitude,2017,True
+348,Nothing was more the audacity than that performance.,the audacity,unbelievable nerve,exclamation,2017,True
+349,We admitted the behavior was the audacity.,the audacity,unbelievable nerve,exclamation,2017,True
+350,That whole situation was the audacity fr.,the audacity,unbelievable nerve,exclamation,2017,True
+351,When Her sister walked in it was pure the audacity energy.,the audacity,unbelievable nerve,exclamation,2017,True
+352,His coach dropped 'I can't even' and the crowd lost it.,I can't even,I'm overwhelmed,exclamation,2013,True
+353,Social media said it was I can't even and they were right.,I can't even,I'm overwhelmed,exclamation,2013,True
+354,Nobody told His coach that I can't even was the vibe.,I can't even,I'm overwhelmed,exclamation,2013,True
+355,His coach said the vibe was giving I can't even.,I can't even,I'm overwhelmed,exclamation,2013,True
+356,The whole energy was snatched and My friend loved it.,snatched,perfectly styled,compliment,2016,True
+357,My friend dropped 'snatched' and the crowd lost it.,snatched,perfectly styled,compliment,2016,True
+358,The team admitted the behavior was snatched.,snatched,perfectly styled,compliment,2016,True
+359,When My friend walked in it was pure snatched energy.,snatched,perfectly styled,compliment,2016,True
+360,The internet called Everyone serving overnight.,serving,presenting impressively,praise,2018,True
+361,His coach honestly think serving is valid.,serving,presenting impressively,praise,2018,True
+362,Everyone dropped 'serving' and the crowd lost it.,serving,presenting impressively,praise,2018,True
+363,Everyone have been on a serving streak lately.,serving,presenting impressively,praise,2018,True
+364,Social media said it was body count and they were right.,body count,number of romantic partners,relationship,2018,True
+365,The whole vibe was giving body count no cap.,body count,number of romantic partners,relationship,2018,True
+366,My friend dropped 'body count' and the crowd lost it.,body count,number of romantic partners,relationship,2018,True
+367,He used 'body count' three times in one sentence.,body count,number of romantic partners,relationship,2018,True
+368,That whole situation was pick me fr.,pick me,attention-seeking by criticizing others,behavior_descriptor,2018,True
+369,People keep saying pick me but Everyone disagree.,pick me,attention-seeking by criticizing others,behavior_descriptor,2018,True
+370,Everyone have been on a pick me streak lately.,pick me,attention-seeking by criticizing others,behavior_descriptor,2018,True
+371,Nobody told Everyone that pick me was the vibe.,pick me,attention-seeking by criticizing others,behavior_descriptor,2018,True
+372,We have been on a finesse streak lately.,finesse,manipulate cleverly,social_act,2016,True
+373,We admitted the behavior was finesse.,finesse,manipulate cleverly,social_act,2016,True
+374,I honestly think finesse is valid.,finesse,manipulate cleverly,social_act,2016,True
+375,People keep saying finesse but We disagree.,finesse,manipulate cleverly,social_act,2016,True
+376,His coach used 'pressed for time' three times in one sentence.,pressed for time,in a hurry,urgency,2014,True
+377,Nothing was more pressed for time than that performance.,pressed for time,in a hurry,urgency,2014,True
+378,The comment section called it pressed for time and moved on.,pressed for time,in a hurry,urgency,2014,True
+379,Everything about that moment screamed pressed for time.,pressed for time,in a hurry,urgency,2014,True
+380,The whole energy was hot take and Her sister loved it.,hot take,controversial opinion,opinion,2016,True
+381,The internet called Her sister hot take overnight.,hot take,controversial opinion,opinion,2016,True
+382,That whole situation was hot take fr.,hot take,controversial opinion,opinion,2016,True
+383,The group chat went crazy over the hot take behavior.,hot take,controversial opinion,opinion,2016,True
+384,Someone called it living rent free and everyone agreed.,living rent free,always on my mind,mental_state,2020,True
+385,When They walked in it was pure living rent free energy.,living rent free,always on my mind,mental_state,2020,True
+386,The group chat went crazy over the living rent free behavior.,living rent free,always on my mind,mental_state,2020,True
+387,They have been on a living rent free streak lately.,living rent free,always on my mind,mental_state,2020,True
+388,Nobody told Her sister that savage was the vibe.,savage,brutally honest/cool,attitude,2014,True
+389,They said the vibe was giving savage.,savage,brutally honest/cool,attitude,2014,True
+390,Nothing was more savage than that performance.,savage,brutally honest/cool,attitude,2014,True
+391,Everything about that moment screamed savage.,savage,brutally honest/cool,attitude,2014,True
+392,The internet called Everyone snack overnight.,snack,attractive person,compliment,2017,True
+393,Nobody told We that snack was the vibe.,snack,attractive person,compliment,2017,True
+394,Nothing was more snack than that performance.,snack,attractive person,compliment,2017,True
+395,Everything about that moment screamed snack.,snack,attractive person,compliment,2017,True
+396,The whole vibe was giving send it no cap.,send it,go for it,encouragement,2018,True
+397,The whole energy was send it and She loved it.,send it,go for it,encouragement,2018,True
+398,Everything about that moment screamed send it.,send it,go for it,encouragement,2018,True
+399,Everyone admitted the behavior was send it.,send it,go for it,encouragement,2018,True
+400,Everything about that moment screamed and I oop.,and I oop,oh no/surprising,exclamation,2019,True
+401,The group chat went crazy over the and I oop behavior.,and I oop,oh no/surprising,exclamation,2019,True
+402,The whole energy was and I oop and We loved it.,and I oop,oh no/surprising,exclamation,2019,True
+403,The whole vibe was giving and I oop no cap.,and I oop,oh no/surprising,exclamation,2019,True
+404,Nothing was more sksksk than that performance.,sksksk,excited/panicking noise,exclamation,2019,True
+405,I honestly think sksksk is valid.,sksksk,excited/panicking noise,exclamation,2019,True
+406,The whole energy was sksksk and He loved it.,sksksk,excited/panicking noise,exclamation,2019,True
+407,That whole situation was sksksk fr.,sksksk,excited/panicking noise,exclamation,2019,True
+408,That whole situation was understood the vibe fr.,understood the vibe,got the atmosphere,social_act,2021,True
+409,I admitted the behavior was understood the vibe.,understood the vibe,got the atmosphere,social_act,2021,True
+410,The whole energy was understood the vibe and I loved it.,understood the vibe,got the atmosphere,social_act,2021,True
+411,Social media said it was understood the vibe and they were right.,understood the vibe,got the atmosphere,social_act,2021,True
+412,We dropped 'giving chaos' and the crowd lost it.,giving chaos,projecting chaotic energy,descriptor,2022,True
+413,We used 'giving chaos' three times in one sentence.,giving chaos,projecting chaotic energy,descriptor,2022,True
+414,Nothing was more giving chaos than that performance.,giving chaos,projecting chaotic energy,descriptor,2022,True
+415,People keep saying giving chaos but We disagree.,giving chaos,projecting chaotic energy,descriptor,2022,True
+416,The team said the vibe was giving ate that up.,ate that up,loved it completely,praise,2021,True
+417,Nobody told The team that ate that up was the vibe.,ate that up,loved it completely,praise,2021,True
+418,The team admitted the behavior was ate that up.,ate that up,loved it completely,praise,2021,True
+419,My friend used 'ate that up' three times in one sentence.,ate that up,loved it completely,praise,2021,True
+420,The group chat went crazy over the that's it that's the tweet behavior.,that's it that's the tweet,that sums it up,summary,2019,True
+421,We have been on a that's it that's the tweet streak lately.,that's it that's the tweet,that sums it up,summary,2019,True
+422,We said the vibe was giving that's it that's the tweet.,that's it that's the tweet,that sums it up,summary,2019,True
+423,We dropped 'that's it that's the tweet' and the crowd lost it.,that's it that's the tweet,that sums it up,summary,2019,True
+424,I used 'ratio' three times in one sentence.,ratio,received more criticism than support,social_media,2019,True
+425,That whole situation was ratio fr.,ratio,received more criticism than support,social_media,2019,True
+426,I honestly think ratio is valid.,ratio,received more criticism than support,social_media,2019,True
+427,I admitted the behavior was ratio.,ratio,received more criticism than support,social_media,2019,True
+428,When They walked in it was pure it do be like that energy.,it do be like that,that's just how it is,acceptance,2018,True
+429,Nothing was more it do be like that than that performance.,it do be like that,that's just how it is,acceptance,2018,True
+430,The whole energy was it do be like that and They loved it.,it do be like that,that's just how it is,acceptance,2018,True
+431,The internet called They it do be like that overnight.,it do be like that,that's just how it is,acceptance,2018,True
+432,Nobody told My friend that lowkey highkey was the vibe.,lowkey highkey,both subtly and openly,degree_modifier,2017,True
+433,His coach honestly think lowkey highkey is valid.,lowkey highkey,both subtly and openly,degree_modifier,2017,True
+434,The whole energy was lowkey highkey and My friend loved it.,lowkey highkey,both subtly and openly,degree_modifier,2017,True
+435,His coach are fully in the lowkey highkey era.,lowkey highkey,both subtly and openly,degree_modifier,2017,True
+436,I admitted the behavior was caught in her feelings.,caught in her feelings,overwhelmed by emotions,emotion,2016,True
+437,The whole energy was caught in her feelings and We loved it.,caught in her feelings,overwhelmed by emotions,emotion,2016,True
+438,I honestly think caught in her feelings is valid.,caught in her feelings,overwhelmed by emotions,emotion,2016,True
+439,When I walked in it was pure caught in her feelings energy.,caught in her feelings,overwhelmed by emotions,emotion,2016,True
+440,Someone called it sending me and everyone agreed.,sending me,making me laugh uncontrollably,humor,2020,True
+441,We said the vibe was giving sending me.,sending me,making me laugh uncontrollably,humor,2020,True
+442,We honestly think sending me is valid.,sending me,making me laugh uncontrollably,humor,2020,True
+443,We dropped 'sending me' and the crowd lost it.,sending me,making me laugh uncontrollably,humor,2020,True
+444,The group chat went crazy over the core memory behavior.,core memory,unforgettable memory,nostalgia,2021,True
+445,They dropped 'core memory' and the crowd lost it.,core memory,unforgettable memory,nostalgia,2021,True
+446,That whole situation was core memory fr.,core memory,unforgettable memory,nostalgia,2021,True
+447,I said the vibe was giving core memory.,core memory,unforgettable memory,nostalgia,2021,True
+448,We said the vibe was giving the moment.,the moment,the peak moment,praise,2022,True
+449,That whole situation was the moment fr.,the moment,the peak moment,praise,2022,True
+450,Someone called it the moment and everyone agreed.,the moment,the peak moment,praise,2022,True
+451,The whole energy was the moment and We loved it.,the moment,the peak moment,praise,2022,True
+452,That whole situation was shift fr.,shift,energy change,descriptor,2022,True
+453,The internet called My friend shift overnight.,shift,energy change,descriptor,2022,True
+454,Social media said it was shift and they were right.,shift,energy change,descriptor,2022,True
+455,My friend used 'shift' three times in one sentence.,shift,energy change,descriptor,2022,True
+456,Social media said it was we move and they were right.,we move,we continue forward,attitude,2021,True
+457,The group chat went crazy over the we move behavior.,we move,we continue forward,attitude,2021,True
+458,My friend honestly think we move is valid.,we move,we continue forward,attitude,2021,True
+459,Someone called it we move and everyone agreed.,we move,we continue forward,attitude,2021,True
+460,The internet called His coach let him cook overnight.,let him cook,let him finish/wait and see,advice,2022,True
+461,He used 'let him cook' three times in one sentence.,let him cook,let him finish/wait and see,advice,2022,True
+462,He have been on a let him cook streak lately.,let him cook,let him finish/wait and see,advice,2022,True
+463,Nothing was more let him cook than that performance.,let him cook,let him finish/wait and see,advice,2022,True
+464,Nobody told Her sister that understood the room was the vibe.,understood the room,read the situation correctly,social_skill,2021,True
+465,The whole vibe was giving understood the room no cap.,understood the room,read the situation correctly,social_skill,2021,True
+466,Her sister admitted the behavior was understood the room.,understood the room,read the situation correctly,social_skill,2021,True
+467,Everyone dropped 'understood the room' and the crowd lost it.,understood the room,read the situation correctly,social_skill,2021,True
+468,We used 'ate the whole runway' three times in one sentence.,ate the whole runway,dominated the fashion show,fashion,2022,True
+469,We admitted the behavior was ate the whole runway.,ate the whole runway,dominated the fashion show,fashion,2022,True
+470,We are fully in the ate the whole runway era.,ate the whole runway,dominated the fashion show,fashion,2022,True
+471,The internet called We ate the whole runway overnight.,ate the whole runway,dominated the fashion show,fashion,2022,True
+472,The internet called I that's lowkey fire overnight.,that's lowkey fire,that's subtly excellent,positive_sentiment,2019,True
+473,The team used 'that's lowkey fire' three times in one sentence.,that's lowkey fire,that's subtly excellent,positive_sentiment,2019,True
+474,I dropped 'that's lowkey fire' and the crowd lost it.,that's lowkey fire,that's subtly excellent,positive_sentiment,2019,True
+475,Someone called it that's lowkey fire and everyone agreed.,that's lowkey fire,that's subtly excellent,positive_sentiment,2019,True
+476,People keep saying manifesting but He disagree.,manifesting,wishing/visualizing into reality,belief,2020,True
+477,Someone called it manifesting and everyone agreed.,manifesting,wishing/visualizing into reality,belief,2020,True
+478,The whole vibe was giving manifesting no cap.,manifesting,wishing/visualizing into reality,belief,2020,True
+479,The internet called He manifesting overnight.,manifesting,wishing/visualizing into reality,belief,2020,True
+480,The internet called His coach living my best life overnight.,living my best life,enjoying life fully,lifestyle,2016,True
+481,The whole energy was living my best life and I loved it.,living my best life,enjoying life fully,lifestyle,2016,True
+482,Someone called it living my best life and everyone agreed.,living my best life,enjoying life fully,lifestyle,2016,True
+483,I honestly think living my best life is valid.,living my best life,enjoying life fully,lifestyle,2016,True
+484,Her sister have been on a it's not giving streak lately.,it's not giving,it's not working,negative_sentiment,2022,True
+485,The group chat went crazy over the it's not giving behavior.,it's not giving,it's not working,negative_sentiment,2022,True
+486,Her sister used 'it's not giving' three times in one sentence.,it's not giving,it's not working,negative_sentiment,2022,True
+487,The whole energy was it's not giving and The team loved it.,it's not giving,it's not working,negative_sentiment,2022,True
+488,They admitted the behavior was pressed for no reason.,pressed for no reason,upset without cause,behavior_descriptor,2020,True
+489,Someone called it pressed for no reason and everyone agreed.,pressed for no reason,upset without cause,behavior_descriptor,2020,True
+490,They said the vibe was giving pressed for no reason.,pressed for no reason,upset without cause,behavior_descriptor,2020,True
+491,Nobody told They that pressed for no reason was the vibe.,pressed for no reason,upset without cause,behavior_descriptor,2020,True
+492,He said the vibe was giving understood assignment perfectly.,understood assignment perfectly,executed flawlessly,praise,2021,True
+493,The comment section called it understood assignment perfectly and moved on.,understood assignment perfectly,executed flawlessly,praise,2021,True
+494,That whole situation was understood assignment perfectly fr.,understood assignment perfectly,executed flawlessly,praise,2021,True
+495,When They walked in it was pure understood assignment perfectly energy.,understood assignment perfectly,executed flawlessly,praise,2021,True
+496,The internet called I pressed about it overnight.,pressed about it,bothered by it,negative_sentiment,2018,True
+497,Nothing was more pressed about it than that performance.,pressed about it,bothered by it,negative_sentiment,2018,True
+498,The team dropped 'pressed about it' and the crowd lost it.,pressed about it,bothered by it,negative_sentiment,2018,True
+499,The comment section called it pressed about it and moved on.,pressed about it,bothered by it,negative_sentiment,2018,True
+500,The comment section called it era over and moved on.,era over,phase has ended,life_phase,2023,True
+501,Everyone honestly think era over is valid.,era over,phase has ended,life_phase,2023,True
+502,People keep saying era over but Everyone disagree.,era over,phase has ended,life_phase,2023,True
+503,Nobody told Everyone that era over was the vibe.,era over,phase has ended,life_phase,2023,True
+504,He are fully in the that ain't it chief era.,that ain't it chief,that's not right,negative_sentiment,2018,True
+505,Social media said it was that ain't it chief and they were right.,that ain't it chief,that's not right,negative_sentiment,2018,True
+506,He used 'that ain't it chief' three times in one sentence.,that ain't it chief,that's not right,negative_sentiment,2018,True
+507,The whole energy was that ain't it chief and Everyone loved it.,that ain't it chief,that's not right,negative_sentiment,2018,True
+508,The group chat went crazy over the the real ones behavior.,the real ones,true/loyal people,loyalty,2017,True
+509,When We walked in it was pure the real ones energy.,the real ones,true/loyal people,loyalty,2017,True
+510,I honestly think the real ones is valid.,the real ones,true/loyal people,loyalty,2017,True
+511,I said the vibe was giving the real ones.,the real ones,true/loyal people,loyalty,2017,True
+512,Everyone dropped 'glow different' and the crowd lost it.,glow different,radiate uniquely,positive_sentiment,2022,True
+513,They used 'glow different' three times in one sentence.,glow different,radiate uniquely,positive_sentiment,2022,True
+514,Everyone said the vibe was giving glow different.,glow different,radiate uniquely,positive_sentiment,2022,True
+515,They have been on a glow different streak lately.,glow different,radiate uniquely,positive_sentiment,2022,True
+516,People keep saying hyped but She disagree.,hyped,very excited,positive_sentiment,2015,True
+517,When My friend walked in it was pure hyped energy.,hyped,very excited,positive_sentiment,2015,True
+518,My friend honestly think hyped is valid.,hyped,very excited,positive_sentiment,2015,True
+519,The internet called My friend hyped overnight.,hyped,very excited,positive_sentiment,2015,True
+520,The internet called She lowkey obsessed overnight.,lowkey obsessed,quietly very interested,degree_modifier,2017,True
+521,Everything about that moment screamed lowkey obsessed.,lowkey obsessed,quietly very interested,degree_modifier,2017,True
+522,The team used 'lowkey obsessed' three times in one sentence.,lowkey obsessed,quietly very interested,degree_modifier,2017,True
+523,When She walked in it was pure lowkey obsessed energy.,lowkey obsessed,quietly very interested,degree_modifier,2017,True
+524,The internet called His coach clout chasing overnight.,clout chasing,seeking fame/attention,social_media,2017,True
+525,Everyone used 'clout chasing' three times in one sentence.,clout chasing,seeking fame/attention,social_media,2017,True
+526,The group chat went crazy over the clout chasing behavior.,clout chasing,seeking fame/attention,social_media,2017,True
+527,Someone called it clout chasing and everyone agreed.,clout chasing,seeking fame/attention,social_media,2017,True
+528,The group chat went crazy over the the plot thickens behavior.,the plot thickens,things are getting complicated,humor,2019,True
+529,He dropped 'the plot thickens' and the crowd lost it.,the plot thickens,things are getting complicated,humor,2019,True
+530,The comment section called it the plot thickens and moved on.,the plot thickens,things are getting complicated,humor,2019,True
+531,People keep saying the plot thickens but Her sister disagree.,the plot thickens,things are getting complicated,humor,2019,True
+532,The group chat went crazy over the sleeping on behavior.,sleeping on,underrating/ignoring,social_act,2018,True
+533,We used 'sleeping on' three times in one sentence.,sleeping on,underrating/ignoring,social_act,2018,True
+534,That whole situation was sleeping on fr.,sleeping on,underrating/ignoring,social_act,2018,True
+535,Nobody told They that sleeping on was the vibe.,sleeping on,underrating/ignoring,social_act,2018,True
+536,Nothing was more it's not that deep than that performance.,it's not that deep,it's not serious,dismissal,2016,True
+537,The whole vibe was giving it's not that deep no cap.,it's not that deep,it's not serious,dismissal,2016,True
+538,Someone called it it's not that deep and everyone agreed.,it's not that deep,it's not serious,dismissal,2016,True
+539,They dropped 'it's not that deep' and the crowd lost it.,it's not that deep,it's not serious,dismissal,2016,True
+540,Everything about that moment screamed lowkey shook.,lowkey shook,quietly shaken/surprised,emotion,2018,True
+541,Nobody told He that lowkey shook was the vibe.,lowkey shook,quietly shaken/surprised,emotion,2018,True
+542,He honestly think lowkey shook is valid.,lowkey shook,quietly shaken/surprised,emotion,2018,True
+543,The whole energy was lowkey shook and Her sister loved it.,lowkey shook,quietly shaken/surprised,emotion,2018,True
+544,Her sister honestly think shook is valid.,shook,shocked/surprised,emotion,2016,True
+545,The whole energy was shook and Her sister loved it.,shook,shocked/surprised,emotion,2016,True
+546,Everything about that moment screamed shook.,shook,shocked/surprised,emotion,2016,True
+547,People keep saying shook but Her sister disagree.,shook,shocked/surprised,emotion,2016,True
+548,The whole vibe was giving big yikes no cap.,big yikes,very embarrassing/awkward,exclamation,2019,True
+549,They are fully in the big yikes era.,big yikes,very embarrassing/awkward,exclamation,2019,True
+550,Her sister dropped 'big yikes' and the crowd lost it.,big yikes,very embarrassing/awkward,exclamation,2019,True
+551,They have been on a big yikes streak lately.,big yikes,very embarrassing/awkward,exclamation,2019,True
+552,People keep saying yikes but My friend disagree.,yikes,how embarrassing/awkward,exclamation,2015,True
+553,Social media said it was yikes and they were right.,yikes,how embarrassing/awkward,exclamation,2015,True
+554,The comment section called it yikes and moved on.,yikes,how embarrassing/awkward,exclamation,2015,True
+555,My friend honestly think yikes is valid.,yikes,how embarrassing/awkward,exclamation,2015,True
+556,Everything about that moment screamed iykyk.,iykyk,if you know you know,exclusivity,2020,True
+557,When His coach walked in it was pure iykyk energy.,iykyk,if you know you know,exclusivity,2020,True
+558,The internet called She iykyk overnight.,iykyk,if you know you know,exclusivity,2020,True
+559,His coach dropped 'iykyk' and the crowd lost it.,iykyk,if you know you know,exclusivity,2020,True
+560,They admitted the behavior was oomf.,oomf,one of my followers,social_media,2018,True
+561,When His coach walked in it was pure oomf energy.,oomf,one of my followers,social_media,2018,True
+562,Everything about that moment screamed oomf.,oomf,one of my followers,social_media,2018,True
+563,Nobody told They that oomf was the vibe.,oomf,one of my followers,social_media,2018,True
+564,Everything about that moment screamed feral.,feral,wildly unhinged/chaotic,behavior_descriptor,2020,True
+565,When Her sister walked in it was pure feral energy.,feral,wildly unhinged/chaotic,behavior_descriptor,2020,True
+566,That whole situation was feral fr.,feral,wildly unhinged/chaotic,behavior_descriptor,2020,True
+567,People keep saying feral but I disagree.,feral,wildly unhinged/chaotic,behavior_descriptor,2020,True
+568,The internet called The team mother overnight.,mother,icon/queen,praise,2022,True
+569,Social media said it was mother and they were right.,mother,icon/queen,praise,2022,True
+570,The whole energy was mother and I loved it.,mother,icon/queen,praise,2022,True
+571,I said the vibe was giving mother.,mother,icon/queen,praise,2022,True
+572,He are fully in the ate her up era.,ate her up,criticized/defeated her,competition,2021,True
+573,The group chat went crazy over the ate her up behavior.,ate her up,criticized/defeated her,competition,2021,True
+574,That whole situation was ate her up fr.,ate her up,criticized/defeated her,competition,2021,True
+575,He admitted the behavior was ate her up.,ate her up,criticized/defeated her,competition,2021,True
+576,Someone called it era check and everyone agreed.,era check,check which phase you're in,life_phase,2022,True
+577,When They walked in it was pure era check energy.,era check,check which phase you're in,life_phase,2022,True
+578,That whole situation was era check fr.,era check,check which phase you're in,life_phase,2022,True
+579,The comment section called it era check and moved on.,era check,check which phase you're in,life_phase,2022,True
+580,The group chat went crazy over the pop off behavior.,pop off,go all out/do great,encouragement,2018,True
+581,Nothing was more pop off than that performance.,pop off,go all out/do great,encouragement,2018,True
+582,Everything about that moment screamed pop off.,pop off,go all out/do great,encouragement,2018,True
+583,The whole vibe was giving pop off no cap.,pop off,go all out/do great,encouragement,2018,True
+584,The whole energy was clout goggles and Everyone loved it.,clout goggles,seeing someone as attractive only for their fame,relationship,2018,True
+585,The whole vibe was giving clout goggles no cap.,clout goggles,seeing someone as attractive only for their fame,relationship,2018,True
+586,Nothing was more clout goggles than that performance.,clout goggles,seeing someone as attractive only for their fame,relationship,2018,True
+587,I admitted the behavior was clout goggles.,clout goggles,seeing someone as attractive only for their fame,relationship,2018,True

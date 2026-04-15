@@ -1,0 +1,125 @@
+sentence_id,sentence,has_slang,slang_term,era,category
+0,The weather was pleasant this morning.,False,,N/A,no_slang
+1,She submitted the report before the deadline.,False,,N/A,no_slang
+2,The meeting started exactly on time.,False,,N/A,no_slang
+3,He purchased groceries at the local supermarket.,False,,N/A,no_slang
+4,The library opens at nine in the morning.,False,,N/A,no_slang
+5,She completed her homework before dinner.,False,,N/A,no_slang
+6,The train arrived three minutes late.,False,,N/A,no_slang
+7,He called his mother every Sunday.,False,,N/A,no_slang
+8,The conference was attended by two hundred people.,False,,N/A,no_slang
+9,She enrolled in an online certification course.,False,,N/A,no_slang
+10,The professor handed back the graded assignments.,False,,N/A,no_slang
+11,He finished reading the chapter before class.,False,,N/A,no_slang
+12,The annual report was published last quarter.,False,,N/A,no_slang
+13,She scheduled a dentist appointment for next week.,False,,N/A,no_slang
+14,The team submitted their proposal by Friday.,False,,N/A,no_slang
+15,He rearranged the furniture in his apartment.,False,,N/A,no_slang
+16,The recipe called for two cups of flour.,False,,N/A,no_slang
+17,She updated her résumé with recent work experience.,False,,N/A,no_slang
+18,The seminar covered topics in behavioral economics.,False,,N/A,no_slang
+19,He arrived at the airport two hours early.,False,,N/A,no_slang
+20,The construction will be completed by March.,False,,N/A,no_slang
+21,She responded to all emails within one business day.,False,,N/A,no_slang
+22,The research paper was published in a peer-reviewed journal.,False,,N/A,no_slang
+23,He attended the orientation session.,False,,N/A,no_slang
+24,The hospital reported a decrease in wait times.,False,,N/A,no_slang
+25,She presented her findings to the board.,False,,N/A,no_slang
+26,The students gathered in the auditorium.,False,,N/A,no_slang
+27,He printed the boarding pass the night before.,False,,N/A,no_slang
+28,The quarterly earnings exceeded expectations.,False,,N/A,no_slang
+29,She joined the company three years ago.,False,,N/A,no_slang
+30,The water boils at one hundred degrees Celsius.,False,,N/A,no_slang
+31,He verified the information before sharing it.,False,,N/A,no_slang
+32,The laboratory results came back negative.,False,,N/A,no_slang
+33,She donated old clothing to the local shelter.,False,,N/A,no_slang
+34,The garden was maintained throughout the summer.,False,,N/A,no_slang
+35,He reviewed the contract carefully.,False,,N/A,no_slang
+36,The documentary was well-received by critics.,False,,N/A,no_slang
+37,She completed the survey in under five minutes.,False,,N/A,no_slang
+38,The package arrived two days ahead of schedule.,False,,N/A,no_slang
+39,He organized the files alphabetically.,False,,N/A,no_slang
+40,The committee voted in favor of the proposal.,False,,N/A,no_slang
+41,She graduated with honors from university.,False,,N/A,no_slang
+42,The bridge was closed for maintenance.,False,,N/A,no_slang
+43,He returned the library books before the due date.,False,,N/A,no_slang
+44,The training session ran from nine to five.,False,,N/A,no_slang
+45,She printed the presentation slides.,False,,N/A,no_slang
+46,The office relocated to a new building last year.,False,,N/A,no_slang
+47,He paid his taxes before the deadline.,False,,N/A,no_slang
+48,The flowers bloomed earlier than usual this spring.,False,,N/A,no_slang
+49,She drafted a follow-up email to the client.,False,,N/A,no_slang
+50,The curriculum was updated to include digital literacy.,False,,N/A,no_slang
+51,He chose the scenic route for the drive.,False,,N/A,no_slang
+52,The software update was released on Tuesday.,False,,N/A,no_slang
+53,She checked the weather forecast before packing.,False,,N/A,no_slang
+54,The meeting notes were distributed via email.,False,,N/A,no_slang
+55,He replaced the light bulb in the kitchen.,False,,N/A,no_slang
+56,The scholarship application required three letters of recommendation.,False,,N/A,no_slang
+57,She backed up her files to an external drive.,False,,N/A,no_slang
+58,The results indicated a significant improvement.,False,,N/A,no_slang
+59,He registered for the fall semester courses.,False,,N/A,no_slang
+60,The festival attracted visitors from across the region.,False,,N/A,no_slang
+61,She calculated the tip before splitting the bill.,False,,N/A,no_slang
+62,The announcement was made during the morning broadcast.,False,,N/A,no_slang
+63,He confirmed his attendance via email.,False,,N/A,no_slang
+64,The clinic offers free health screenings on Fridays.,False,,N/A,no_slang
+65,She selected the business class seat for comfort.,False,,N/A,no_slang
+66,The infrastructure project was approved by the city council.,False,,N/A,no_slang
+67,He kept a daily journal for personal reflection.,False,,N/A,no_slang
+68,The museum exhibit opened to the public last weekend.,False,,N/A,no_slang
+69,She handed in the assignment before the deadline.,False,,N/A,no_slang
+70,The interest rate was adjusted by the central bank.,False,,N/A,no_slang
+71,He subscribed to the newsletter for industry news.,False,,N/A,no_slang
+72,The performance review was scheduled for next month.,False,,N/A,no_slang
+73,She attended the parent-teacher conference.,False,,N/A,no_slang
+74,The warranty covers defects for up to two years.,False,,N/A,no_slang
+75,He compared prices before making the purchase.,False,,N/A,no_slang
+76,The flight landed fifteen minutes ahead of schedule.,False,,N/A,no_slang
+77,She filed the insurance claim promptly.,False,,N/A,no_slang
+78,The nutritionist recommended a balanced diet.,False,,N/A,no_slang
+79,He organized a fundraiser for the local school.,False,,N/A,no_slang
+80,The university library has over one million books.,False,,N/A,no_slang
+81,She saved her progress and closed the document.,False,,N/A,no_slang
+82,The plumber fixed the leaking faucet in the bathroom.,False,,N/A,no_slang
+83,He sent the package via registered mail.,False,,N/A,no_slang
+84,The proposal outlined three potential solutions.,False,,N/A,no_slang
+85,She passed her driving test on the first attempt.,False,,N/A,no_slang
+86,The power outage lasted approximately two hours.,False,,N/A,no_slang
+87,He studied for the bar exam for six months.,False,,N/A,no_slang
+88,The new regulations took effect at the start of the year.,False,,N/A,no_slang
+89,She prepared a detailed itinerary for the trip.,False,,N/A,no_slang
+90,The hospital staff worked overtime during the holidays.,False,,N/A,no_slang
+91,He renewed his passport at the local office.,False,,N/A,no_slang
+92,The manager approved the budget for next quarter.,False,,N/A,no_slang
+93,She cleaned out her email inbox completely.,False,,N/A,no_slang
+94,The survey results were compiled into a spreadsheet.,False,,N/A,no_slang
+95,He measured the dimensions of the room.,False,,N/A,no_slang
+96,The committee reviewed the application carefully.,False,,N/A,no_slang
+97,She installed the updated version of the software.,False,,N/A,no_slang
+98,The flight attendant demonstrated the safety procedures.,False,,N/A,no_slang
+99,He calculated the total cost of the project.,False,,N/A,no_slang
+100,The maintenance team repaired the elevator within hours.,False,,N/A,no_slang
+101,She kept the receipt for the return.,False,,N/A,no_slang
+102,The investor read the prospectus before committing funds.,False,,N/A,no_slang
+103,He notified the team about the schedule change.,False,,N/A,no_slang
+104,The forecast predicted rain for the weekend.,False,,N/A,no_slang
+105,She filed the documents in the correct folder.,False,,N/A,no_slang
+106,The technician diagnosed the issue remotely.,False,,N/A,no_slang
+107,He made a list before going to the hardware store.,False,,N/A,no_slang
+108,The student took detailed notes during the lecture.,False,,N/A,no_slang
+109,She arranged the chairs for the event.,False,,N/A,no_slang
+110,The application form required two forms of identification.,False,,N/A,no_slang
+111,He tracked the shipment using the provided number.,False,,N/A,no_slang
+112,The employee handbook was updated last year.,False,,N/A,no_slang
+113,She completed the compliance training module.,False,,N/A,no_slang
+114,The report compared data from three consecutive years.,False,,N/A,no_slang
+115,He measured the ingredients precisely.,False,,N/A,no_slang
+116,The landlord responded to the maintenance request within a day.,False,,N/A,no_slang
+117,She returned the call during business hours.,False,,N/A,no_slang
+118,The budget proposal was reviewed by the finance team.,False,,N/A,no_slang
+119,He attended the quarterly review meeting.,False,,N/A,no_slang
+120,The architect submitted the revised blueprints.,False,,N/A,no_slang
+121,She informed the clients about the delay.,False,,N/A,no_slang
+122,The driver followed the GPS instructions carefully.,False,,N/A,no_slang
+123,He stored the documents securely online.,False,,N/A,no_slang

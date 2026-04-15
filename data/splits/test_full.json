@@ -1,0 +1,2902 @@
+[
+  {
+    "sentence": "She just understood the assignment perfectly.",
+    "label": "praise",
+    "slang_term": "understood assignment perfectly",
+    "normalized": "executed flawlessly",
+    "era": "2021",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She ratioed him into oblivion.",
+    "label": "social_media",
+    "slang_term": "ratio",
+    "normalized": "received more criticism than support",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She threw shade but stayed unbothered the whole time.",
+    "label": "multi_slang",
+    "slang_term": "threw shade|unbothered",
+    "normalized": "",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Deadass I saw him yesterday.",
+    "label": "truth_assertion",
+    "slang_term": "deadass",
+    "normalized": "seriously",
+    "era": "2015",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The event was lit from start to finish.",
+    "label": "positive_sentiment",
+    "slang_term": "lit",
+    "normalized": "exciting/excellent",
+    "era": "2015",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "My friend used 'vibe check' three times in one sentence.",
+    "label": "social_act",
+    "slang_term": "vibe check",
+    "normalized": "assess the mood",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Pressed for absolutely no reason.",
+    "label": "negative_sentiment",
+    "slang_term": "pressed",
+    "normalized": "stressed/upset",
+    "era": "2015",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She understood the room immediately.",
+    "label": "social_skill",
+    "slang_term": "understood the room",
+    "normalized": "read the situation correctly",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He's giving no vibes.",
+    "label": "negative_sentiment",
+    "slang_term": "no vibes",
+    "normalized": "bad energy",
+    "era": "2018",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The survey results were compiled into a spreadsheet.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "When Everyone walked in it was pure glow up energy.",
+    "label": "transformation",
+    "slang_term": "glow up",
+    "normalized": "positive transformation",
+    "era": "2013",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The internet called I that's lowkey fire overnight.",
+    "label": "positive_sentiment",
+    "slang_term": "that's lowkey fire",
+    "normalized": "that's subtly excellent",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She walks in like a main character.",
+    "label": "social_role",
+    "slang_term": "main character",
+    "normalized": "acting as protagonist",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He understood the assignment perfectly at the event.",
+    "label": "praise",
+    "slang_term": "understood assignment perfectly",
+    "normalized": "executed flawlessly",
+    "era": "2021",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The energy in here is not it.",
+    "label": "negative_sentiment",
+    "slang_term": "not it",
+    "normalized": "not good/wrong",
+    "era": "2019",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "His coach honestly think clout is valid.",
+    "label": "social_media",
+    "slang_term": "clout",
+    "normalized": "social influence",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The whole vibe is off today.",
+    "label": "descriptor",
+    "slang_term": "vibe",
+    "normalized": "atmosphere/feeling",
+    "era": "2015",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Fr bro the vibe was lit and everyone was bussin.",
+    "label": "multi_slang",
+    "slang_term": "fr|lit|bussin",
+    "normalized": "",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The whole vibe was giving simp no cap.",
+    "label": "relationship",
+    "slang_term": "simp",
+    "normalized": "excessively devoted person",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She's one of the real ones.",
+    "label": "loyalty",
+    "slang_term": "the real ones",
+    "normalized": "true/loyal people",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Don't be so basic.",
+    "label": "insult",
+    "slang_term": "basic",
+    "normalized": "mainstream/unoriginal",
+    "era": "2012",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "My friend said the vibe was giving green flag.",
+    "label": "relationship",
+    "slang_term": "green flag",
+    "normalized": "positive sign",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Nothing was more slaps than that performance.",
+    "label": "positive_sentiment",
+    "slang_term": "slaps",
+    "normalized": "sounds excellent",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The ratio tells the real story.",
+    "label": "social_media",
+    "slang_term": "ratio",
+    "normalized": "received more criticism than support",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He was blinded by clout goggles.",
+    "label": "relationship",
+    "slang_term": "clout goggles",
+    "normalized": "seeing someone as attractive only for their fame",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Nothing was more snack than that performance.",
+    "label": "compliment",
+    "slang_term": "snack",
+    "normalized": "attractive person",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Highkey stressed about this exam.",
+    "label": "degree_modifier",
+    "slang_term": "highkey",
+    "normalized": "very much/openly",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "When She walked in it was pure woke energy.",
+    "label": "social_awareness",
+    "slang_term": "woke",
+    "normalized": "socially aware",
+    "era": "2014",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Best album of the year, periodt.",
+    "label": "emphasis",
+    "slang_term": "periodt",
+    "normalized": "period/end of discussion",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "People keep saying YOLO but She disagree.",
+    "label": "attitude",
+    "slang_term": "YOLO",
+    "normalized": "you only live once",
+    "era": "2011",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The whole vibe was giving and I oop no cap.",
+    "label": "exclamation",
+    "slang_term": "and I oop",
+    "normalized": "oh no/surprising",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Her sister admitted the behavior was clout.",
+    "label": "social_media",
+    "slang_term": "clout",
+    "normalized": "social influence",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She threw shade with just her eyes.",
+    "label": "social_act",
+    "slang_term": "throw shade",
+    "normalized": "subtly insult",
+    "era": "2013",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "I loved every second no cap.",
+    "label": "truth_assertion",
+    "slang_term": "no cap",
+    "normalized": "honestly/for real",
+    "era": "2017",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Nothing wrong with being a little basic.",
+    "label": "insult",
+    "slang_term": "basic",
+    "normalized": "mainstream/unoriginal",
+    "era": "2012",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He threw serious shade in that interview.",
+    "label": "social_act",
+    "slang_term": "shade",
+    "normalized": "subtle insult",
+    "era": "2013",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She did an era check and pivoted.",
+    "label": "life_phase",
+    "slang_term": "era check",
+    "normalized": "check which phase you're in",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Unbothered and thriving.",
+    "label": "attitude",
+    "slang_term": "unbothered",
+    "normalized": "completely indifferent",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She handed in the assignment before the deadline.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "I admitted the behavior was vibe.",
+    "label": "descriptor",
+    "slang_term": "vibe",
+    "normalized": "atmosphere/feeling",
+    "era": "2015",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The team admitted the behavior was mid.",
+    "label": "negative_sentiment",
+    "slang_term": "mid",
+    "normalized": "mediocre",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "That whole situation was flex fr.",
+    "label": "social_act",
+    "slang_term": "flex",
+    "normalized": "show off",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Quiet flex hits different.",
+    "label": "social_act",
+    "slang_term": "flex",
+    "normalized": "show off",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Woke politics divide people.",
+    "label": "social_awareness",
+    "slang_term": "woke",
+    "normalized": "socially aware",
+    "era": "2014",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "People keep saying feels but The team disagree.",
+    "label": "emotion",
+    "slang_term": "feels",
+    "normalized": "emotions",
+    "era": "2012",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The group chat went crazy over the fomo behavior.",
+    "label": "emotion",
+    "slang_term": "fomo",
+    "normalized": "fear of missing out",
+    "era": "2013",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Stop flexing on us.",
+    "label": "social_act",
+    "slang_term": "flex",
+    "normalized": "show off",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "That whole situation was clout fr.",
+    "label": "social_media",
+    "slang_term": "clout",
+    "normalized": "social influence",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The whole vibe was giving it's not that deep no cap.",
+    "label": "dismissal",
+    "slang_term": "it's not that deep",
+    "normalized": "it's not serious",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Bussin sandwiches at that spot.",
+    "label": "positive_sentiment",
+    "slang_term": "bussin",
+    "normalized": "extremely good",
+    "era": "2020",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Absolutely shook by that ending.",
+    "label": "emotion",
+    "slang_term": "shook",
+    "normalized": "shocked/surprised",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The whole vibe was giving no cap no cap.",
+    "label": "truth_assertion",
+    "slang_term": "no cap",
+    "normalized": "honestly/for real",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The vibe is not it today.",
+    "label": "negative_sentiment",
+    "slang_term": "not it",
+    "normalized": "not good/wrong",
+    "era": "2019",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Social media said it was sus and they were right.",
+    "label": "behavior_descriptor",
+    "slang_term": "sus",
+    "normalized": "suspicious",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Everything about that moment screamed iykyk.",
+    "label": "exclusivity",
+    "slang_term": "iykyk",
+    "normalized": "if you know you know",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She kept the receipt for the return.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "She went full feral after the news.",
+    "label": "behavior_descriptor",
+    "slang_term": "feral",
+    "normalized": "wildly unhinged/chaotic",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "That whole situation was ick fr.",
+    "label": "relationship",
+    "slang_term": "ick",
+    "normalized": "sudden repulsion",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "That decision was an L.",
+    "label": "negative_sentiment",
+    "slang_term": "L",
+    "normalized": "loss/failure",
+    "era": "2018",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "This place is giving 90s vibes.",
+    "label": "descriptor",
+    "slang_term": "it's giving",
+    "normalized": "it reminds me of",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She clapped back with receipts and it was lowkey savage.",
+    "label": "multi_slang",
+    "slang_term": "clapped back|receipts|lowkey|savage",
+    "normalized": "",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She unalived her character in the game.",
+    "label": "euphemism",
+    "slang_term": "unalive",
+    "normalized": "die/kill (euphemism)",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She left and the plot thickened.",
+    "label": "humor",
+    "slang_term": "the plot thickens",
+    "normalized": "things are getting complicated",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "I can't even, this is too funny.",
+    "label": "exclamation",
+    "slang_term": "I can't even",
+    "normalized": "I'm overwhelmed",
+    "era": "2013",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He's in his redemption era.",
+    "label": "life_phase",
+    "slang_term": "era",
+    "normalized": "personal life phase",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "They are fully in the gassed era.",
+    "label": "positive_sentiment",
+    "slang_term": "gassed",
+    "normalized": "overly hyped/flattered",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "He finally entered the soft life.",
+    "label": "lifestyle",
+    "slang_term": "soft life",
+    "normalized": "comfortable/luxurious life",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "That was painful on god.",
+    "label": "truth_assertion",
+    "slang_term": "on god",
+    "normalized": "I swear",
+    "era": "2018",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Bruh moment incoming.",
+    "label": "exclamation",
+    "slang_term": "bruh",
+    "normalized": "dude/wow",
+    "era": "2015",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "That plan is not it.",
+    "label": "negative_sentiment",
+    "slang_term": "not it",
+    "normalized": "not good/wrong",
+    "era": "2019",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Stay woke.",
+    "label": "social_awareness",
+    "slang_term": "woke",
+    "normalized": "socially aware",
+    "era": "2014",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The plot thickens with every reveal.",
+    "label": "humor",
+    "slang_term": "the plot thickens",
+    "normalized": "things are getting complicated",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Ngl that was bussin and it slaps differently at night.",
+    "label": "multi_slang",
+    "slang_term": "ngl|bussin|slaps",
+    "normalized": "",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The group chat went crazy over the clout chasing behavior.",
+    "label": "social_media",
+    "slang_term": "clout chasing",
+    "normalized": "seeking fame/attention",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "That house is literally goals.",
+    "label": "aspiration",
+    "slang_term": "goals",
+    "normalized": "aspirational",
+    "era": "2014",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She glows different post-breakup.",
+    "label": "positive_sentiment",
+    "slang_term": "glow different",
+    "normalized": "radiate uniquely",
+    "era": "2022",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "This show is sending me.",
+    "label": "humor",
+    "slang_term": "sending me",
+    "normalized": "making me laugh uncontrollably",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Him cooking is such a green flag.",
+    "label": "relationship",
+    "slang_term": "green flag",
+    "normalized": "positive sign",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The whole vibe was giving send it no cap.",
+    "label": "encouragement",
+    "slang_term": "send it",
+    "normalized": "go for it",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She's self-aware about being delulu.",
+    "label": "behavior_descriptor",
+    "slang_term": "delulu",
+    "normalized": "delusional",
+    "era": "2023",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "People keep saying squad goals but They disagree.",
+    "label": "aspiration",
+    "slang_term": "squad goals",
+    "normalized": "ideal friendship group",
+    "era": "2014",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "That whole situation was green flag fr.",
+    "label": "relationship",
+    "slang_term": "green flag",
+    "normalized": "positive sign",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The group chat went crazy over the ate her up behavior.",
+    "label": "competition",
+    "slang_term": "ate her up",
+    "normalized": "criticized/defeated her",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "We have been on a that's it that's the tweet streak lately.",
+    "label": "summary",
+    "slang_term": "that's it that's the tweet",
+    "normalized": "that sums it up",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Everything about that moment screamed lowkey obsessed.",
+    "label": "degree_modifier",
+    "slang_term": "lowkey obsessed",
+    "normalized": "quietly very interested",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Collecting red flags like trophies.",
+    "label": "relationship",
+    "slang_term": "red flag",
+    "normalized": "warning sign",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "I can't even right now.",
+    "label": "exclamation",
+    "slang_term": "I can't even",
+    "normalized": "I'm overwhelmed",
+    "era": "2013",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He texted back and the plot thickens.",
+    "label": "humor",
+    "slang_term": "the plot thickens",
+    "normalized": "things are getting complicated",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "When My friend walked in it was pure ngl energy.",
+    "label": "truth_assertion",
+    "slang_term": "ngl",
+    "normalized": "not going to lie",
+    "era": "2015",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Manifesting good things only.",
+    "label": "belief",
+    "slang_term": "manifesting",
+    "normalized": "wishing/visualizing into reality",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The infrastructure project was approved by the city council.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "When His coach walked in it was pure iykyk energy.",
+    "label": "exclusivity",
+    "slang_term": "iykyk",
+    "normalized": "if you know you know",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The whole energy was clout and His coach loved it.",
+    "label": "social_media",
+    "slang_term": "clout",
+    "normalized": "social influence",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She stood you up? Understood.",
+    "label": "agreement",
+    "slang_term": "understood",
+    "normalized": "I see/acknowledged",
+    "era": "2021",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "That's a major red flag.",
+    "label": "relationship",
+    "slang_term": "red flag",
+    "normalized": "warning sign",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The quarterly earnings exceeded expectations.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "We said the vibe was giving swag.",
+    "label": "fashion",
+    "slang_term": "swag",
+    "normalized": "style/confidence",
+    "era": "2010",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "I honestly think the real ones is valid.",
+    "label": "loyalty",
+    "slang_term": "the real ones",
+    "normalized": "true/loyal people",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The internet ate that up.",
+    "label": "praise",
+    "slang_term": "ate that up",
+    "normalized": "loved it completely",
+    "era": "2021",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Everyone admitted the behavior was send it.",
+    "label": "encouragement",
+    "slang_term": "send it",
+    "normalized": "go for it",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She's talented and humble, that's it that's the tweet.",
+    "label": "summary",
+    "slang_term": "that's it that's the tweet",
+    "normalized": "that sums it up",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "They said it's not that deep and they were right.",
+    "label": "dismissal",
+    "slang_term": "it's not that deep",
+    "normalized": "it's not serious",
+    "era": "2016",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Pressed for no reason online.",
+    "label": "behavior_descriptor",
+    "slang_term": "pressed for no reason",
+    "normalized": "upset without cause",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Someone called it vibe and everyone agreed.",
+    "label": "descriptor",
+    "slang_term": "vibe",
+    "normalized": "atmosphere/feeling",
+    "era": "2015",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Someone called it caught in 4K and everyone agreed.",
+    "label": "exposure",
+    "slang_term": "caught in 4K",
+    "normalized": "caught red-handed",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The scholarship application required three letters of recommendation.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "She's a lowkey snack honestly.",
+    "label": "compliment",
+    "slang_term": "lowkey snack",
+    "normalized": "unexpectedly attractive",
+    "era": "2018",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "That design? Fire.",
+    "label": "positive_sentiment",
+    "slang_term": "fire",
+    "normalized": "excellent",
+    "era": "2014",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "This track slaps.",
+    "label": "positive_sentiment",
+    "slang_term": "slaps",
+    "normalized": "sounds excellent",
+    "era": "2018",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The documentary was well-received by critics.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "She's all green flags.",
+    "label": "relationship",
+    "slang_term": "green flag",
+    "normalized": "positive sign",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He's feral at parties.",
+    "label": "behavior_descriptor",
+    "slang_term": "feral",
+    "normalized": "wildly unhinged/chaotic",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "We admitted the behavior was ate the whole runway.",
+    "label": "fashion",
+    "slang_term": "ate the whole runway",
+    "normalized": "dominated the fashion show",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She manifested that promotion.",
+    "label": "belief",
+    "slang_term": "manifesting",
+    "normalized": "wishing/visualizing into reality",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He's always pressed for time.",
+    "label": "urgency",
+    "slang_term": "pressed for time",
+    "normalized": "in a hurry",
+    "era": "2014",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The clout goggles are strong with that one.",
+    "label": "relationship",
+    "slang_term": "clout goggles",
+    "normalized": "seeing someone as attractive only for their fame",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Going feral in the comments.",
+    "label": "behavior_descriptor",
+    "slang_term": "feral",
+    "normalized": "wildly unhinged/chaotic",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The pick me vibes are strong.",
+    "label": "behavior_descriptor",
+    "slang_term": "pick me",
+    "normalized": "attention-seeking by criticizing others",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The curriculum was updated to include digital literacy.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "He said it but that ain't it chief.",
+    "label": "negative_sentiment",
+    "slang_term": "that ain't it chief",
+    "normalized": "that's not right",
+    "era": "2018",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "We honestly think sending me is valid.",
+    "label": "humor",
+    "slang_term": "sending me",
+    "normalized": "making me laugh uncontrollably",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Ate that speech.",
+    "label": "praise",
+    "slang_term": "ate",
+    "normalized": "performed excellently",
+    "era": "2020",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She stans every project he drops.",
+    "label": "fandom",
+    "slang_term": "stan",
+    "normalized": "obsessive fan",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "That whole situation was core memory fr.",
+    "label": "nostalgia",
+    "slang_term": "core memory",
+    "normalized": "unforgettable memory",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Based and true.",
+    "label": "positive_sentiment",
+    "slang_term": "based",
+    "normalized": "admirably authentic",
+    "era": "2020",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He gave her the ick.",
+    "label": "relationship",
+    "slang_term": "ick",
+    "normalized": "sudden repulsion",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Entering my unbothered era.",
+    "label": "life_phase",
+    "slang_term": "era",
+    "normalized": "personal life phase",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She's lowkey obsessed with him.",
+    "label": "degree_modifier",
+    "slang_term": "lowkey obsessed",
+    "normalized": "quietly very interested",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She's a pick me and doesn't see it.",
+    "label": "behavior_descriptor",
+    "slang_term": "pick me",
+    "normalized": "attention-seeking by criticizing others",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "That whole situation was the moment fr.",
+    "label": "praise",
+    "slang_term": "the moment",
+    "normalized": "the peak moment",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Drip too hard to ignore.",
+    "label": "fashion",
+    "slang_term": "drip",
+    "normalized": "stylish outfit",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Social media said it was red flag and they were right.",
+    "label": "relationship",
+    "slang_term": "red flag",
+    "normalized": "warning sign",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "I are fully in the it's giving era.",
+    "label": "descriptor",
+    "slang_term": "it's giving",
+    "normalized": "it reminds me of",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The recipe called for two cups of flour.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "He admitted the behavior was clapped back.",
+    "label": "social_act",
+    "slang_term": "clapped back",
+    "normalized": "responded sharply",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Are you deadass right now?",
+    "label": "truth_assertion",
+    "slang_term": "deadass",
+    "normalized": "seriously",
+    "era": "2015",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "People keep saying feral but I disagree.",
+    "label": "behavior_descriptor",
+    "slang_term": "feral",
+    "normalized": "wildly unhinged/chaotic",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "No vibes at that event.",
+    "label": "negative_sentiment",
+    "slang_term": "no vibes",
+    "normalized": "bad energy",
+    "era": "2018",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She gives good vibes.",
+    "label": "descriptor",
+    "slang_term": "vibe",
+    "normalized": "atmosphere/feeling",
+    "era": "2015",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He replied and it was yikes.",
+    "label": "exclamation",
+    "slang_term": "yikes",
+    "normalized": "how embarrassing/awkward",
+    "era": "2015",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Oomf uploaded a fire photo.",
+    "label": "social_media",
+    "slang_term": "oomf",
+    "normalized": "one of my followers",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The beat is straight fire.",
+    "label": "positive_sentiment",
+    "slang_term": "fire",
+    "normalized": "excellent",
+    "era": "2014",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Everything about that moment screamed gassed.",
+    "label": "positive_sentiment",
+    "slang_term": "gassed",
+    "normalized": "overly hyped/flattered",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "I can't even begin to explain.",
+    "label": "exclamation",
+    "slang_term": "I can't even",
+    "normalized": "I'm overwhelmed",
+    "era": "2013",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "That whole situation was NPC fr.",
+    "label": "insult",
+    "slang_term": "NPC",
+    "normalized": "mindless person",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Understood, noted, moving on.",
+    "label": "agreement",
+    "slang_term": "understood",
+    "normalized": "I see/acknowledged",
+    "era": "2021",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "My friend honestly think yikes is valid.",
+    "label": "exclamation",
+    "slang_term": "yikes",
+    "normalized": "how embarrassing/awkward",
+    "era": "2015",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The internet called I fr overnight.",
+    "label": "truth_assertion",
+    "slang_term": "fr",
+    "normalized": "for real",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "I honestly think living my best life is valid.",
+    "label": "lifestyle",
+    "slang_term": "living my best life",
+    "normalized": "enjoying life fully",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "That bassline slaps.",
+    "label": "positive_sentiment",
+    "slang_term": "slaps",
+    "normalized": "sounds excellent",
+    "era": "2018",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Everyone felt the shift.",
+    "label": "descriptor",
+    "slang_term": "shift",
+    "normalized": "energy change",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Nothing was more main character energy than that performance.",
+    "label": "social_role",
+    "slang_term": "main character energy",
+    "normalized": "protagonist energy",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Check the drip.",
+    "label": "fashion",
+    "slang_term": "drip",
+    "normalized": "stylish outfit",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "They didn't let him cook.",
+    "label": "advice",
+    "slang_term": "let him cook",
+    "normalized": "let him finish/wait and see",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Why is everyone pressed today?",
+    "label": "negative_sentiment",
+    "slang_term": "pressed",
+    "normalized": "stressed/upset",
+    "era": "2015",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The whole energy was mother and I loved it.",
+    "label": "praise",
+    "slang_term": "mother",
+    "normalized": "icon/queen",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Sold her values for clout.",
+    "label": "social_media",
+    "slang_term": "clout",
+    "normalized": "social influence",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The ick hit out of nowhere.",
+    "label": "relationship",
+    "slang_term": "ick",
+    "normalized": "sudden repulsion",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He's so based for saying that.",
+    "label": "positive_sentiment",
+    "slang_term": "based",
+    "normalized": "admirably authentic",
+    "era": "2020",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He said that era is over.",
+    "label": "life_phase",
+    "slang_term": "era over",
+    "normalized": "phase has ended",
+    "era": "2023",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The internet called Everyone left no crumbs overnight.",
+    "label": "praise",
+    "slang_term": "left no crumbs",
+    "normalized": "left nothing to improve",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "He was caught in 4K cheating.",
+    "label": "exposure",
+    "slang_term": "caught in 4K",
+    "normalized": "caught red-handed",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Someone called it cap and everyone agreed.",
+    "label": "truth_assertion",
+    "slang_term": "cap",
+    "normalized": "lie",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Ngl I cried a little.",
+    "label": "truth_assertion",
+    "slang_term": "ngl",
+    "normalized": "not going to lie",
+    "era": "2015",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She returned the call during business hours.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "Everything about that moment screamed rent free.",
+    "label": "mental_state",
+    "slang_term": "rent free",
+    "normalized": "always on my mind",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Rent free and I can't evict it.",
+    "label": "mental_state",
+    "slang_term": "rent free",
+    "normalized": "always on my mind",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Social media said it was understood the vibe and they were right.",
+    "label": "social_act",
+    "slang_term": "understood the vibe",
+    "normalized": "got the atmosphere",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She's the best, periodt.",
+    "label": "emphasis",
+    "slang_term": "periodt",
+    "normalized": "period/end of discussion",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The talking stage is exhausting.",
+    "label": "relationship",
+    "slang_term": "talking stage",
+    "normalized": "early dating phase",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She ate her up and left.",
+    "label": "competition",
+    "slang_term": "ate her up",
+    "normalized": "criticized/defeated her",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Just send it bro.",
+    "label": "encouragement",
+    "slang_term": "send it",
+    "normalized": "go for it",
+    "era": "2018",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Plot thickens every day.",
+    "label": "humor",
+    "slang_term": "the plot thickens",
+    "normalized": "things are getting complicated",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He's always been one of the real ones.",
+    "label": "loyalty",
+    "slang_term": "the real ones",
+    "normalized": "true/loyal people",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "NPC crowd at that rally.",
+    "label": "insult",
+    "slang_term": "NPC",
+    "normalized": "mindless person",
+    "era": "2022",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Nothing was more soft life than that performance.",
+    "label": "lifestyle",
+    "slang_term": "soft life",
+    "normalized": "comfortable/luxurious life",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "That photo screams squad goals.",
+    "label": "aspiration",
+    "slang_term": "squad goals",
+    "normalized": "ideal friendship group",
+    "era": "2014",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "We're in a situationship.",
+    "label": "relationship",
+    "slang_term": "situationship",
+    "normalized": "undefined relationship",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The team understood the assignment.",
+    "label": "praise",
+    "slang_term": "understood the assignment",
+    "normalized": "performed perfectly",
+    "era": "2021",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Living that main character energy.",
+    "label": "social_role",
+    "slang_term": "main character energy",
+    "normalized": "protagonist energy",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The team said the vibe was giving cancel culture.",
+    "label": "social_act",
+    "slang_term": "cancel culture",
+    "normalized": "public boycotting",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Pure no thoughts head empty energy.",
+    "label": "humor",
+    "slang_term": "no thoughts head empty",
+    "normalized": "mentally blank",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Sksksk save the turtles.",
+    "label": "exclamation",
+    "slang_term": "sksksk",
+    "normalized": "excited/panicking noise",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Getting finessed is embarrassing.",
+    "label": "social_act",
+    "slang_term": "finesse",
+    "normalized": "manipulate cleverly",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Lowkey shook by how good it was.",
+    "label": "emotion",
+    "slang_term": "lowkey shook",
+    "normalized": "quietly shaken/surprised",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "They stan that band hard.",
+    "label": "fandom",
+    "slang_term": "stan",
+    "normalized": "obsessive fan",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He was a victim of clout goggles.",
+    "label": "relationship",
+    "slang_term": "clout goggles",
+    "normalized": "seeing someone as attractive only for their fame",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Everything she said was cap.",
+    "label": "truth_assertion",
+    "slang_term": "cap",
+    "normalized": "lie",
+    "era": "2017",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The group chat went crazy over the living rent free behavior.",
+    "label": "mental_state",
+    "slang_term": "living rent free",
+    "normalized": "always on my mind",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "He tracked the shipment using the provided number.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "That's a hot take honestly.",
+    "label": "opinion",
+    "slang_term": "hot take",
+    "normalized": "controversial opinion",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Pressed for time on this project.",
+    "label": "urgency",
+    "slang_term": "pressed for time",
+    "normalized": "in a hurry",
+    "era": "2014",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Let him cook before judging.",
+    "label": "advice",
+    "slang_term": "let him cook",
+    "normalized": "let him finish/wait and see",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The internet called We highkey overnight.",
+    "label": "degree_modifier",
+    "slang_term": "highkey",
+    "normalized": "very much/openly",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Some find the term woke overused.",
+    "label": "social_awareness",
+    "slang_term": "woke",
+    "normalized": "socially aware",
+    "era": "2014",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The comment section called it lit and moved on.",
+    "label": "positive_sentiment",
+    "slang_term": "lit",
+    "normalized": "exciting/excellent",
+    "era": "2015",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Don't be thirsty on social media.",
+    "label": "behavior_descriptor",
+    "slang_term": "thirsty",
+    "normalized": "desperate for attention",
+    "era": "2012",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Pop off king!",
+    "label": "encouragement",
+    "slang_term": "pop off",
+    "normalized": "go all out/do great",
+    "era": "2018",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He's a whole snack.",
+    "label": "compliment",
+    "slang_term": "snack",
+    "normalized": "attractive person",
+    "era": "2017",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Pick me energy from the start.",
+    "label": "behavior_descriptor",
+    "slang_term": "pick me",
+    "normalized": "attention-seeking by criticizing others",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Finesse level: legendary.",
+    "label": "social_act",
+    "slang_term": "finesse",
+    "normalized": "manipulate cleverly",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The comment section called it tea and moved on.",
+    "label": "social_media",
+    "slang_term": "tea",
+    "normalized": "gossip",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The team admitted the behavior was ate that up.",
+    "label": "praise",
+    "slang_term": "ate that up",
+    "normalized": "loved it completely",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She ate the whole runway.",
+    "label": "praise",
+    "slang_term": "ate",
+    "normalized": "performed excellently",
+    "era": "2020",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Don't be salty about it.",
+    "label": "negative_sentiment",
+    "slang_term": "salty",
+    "normalized": "bitter/upset",
+    "era": "2013",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Ignoring the red flags again.",
+    "label": "relationship",
+    "slang_term": "red flag",
+    "normalized": "warning sign",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He came across as thirsty.",
+    "label": "behavior_descriptor",
+    "slang_term": "thirsty",
+    "normalized": "desperate for attention",
+    "era": "2012",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She gave us the moment.",
+    "label": "praise",
+    "slang_term": "the moment",
+    "normalized": "the peak moment",
+    "era": "2022",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "I used 'ratio' three times in one sentence.",
+    "label": "social_media",
+    "slang_term": "ratio",
+    "normalized": "received more criticism than support",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Everything about that moment screamed highkey.",
+    "label": "degree_modifier",
+    "slang_term": "highkey",
+    "normalized": "very much/openly",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "His coach said the vibe was giving salty.",
+    "label": "negative_sentiment",
+    "slang_term": "salty",
+    "normalized": "bitter/upset",
+    "era": "2013",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Everything about that moment screamed oomf.",
+    "label": "social_media",
+    "slang_term": "oomf",
+    "normalized": "one of my followers",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Who's got the tea?",
+    "label": "social_media",
+    "slang_term": "tea",
+    "normalized": "gossip",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "That playlist is painfully basic.",
+    "label": "insult",
+    "slang_term": "basic",
+    "normalized": "mainstream/unoriginal",
+    "era": "2012",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Deadass thought she was joking.",
+    "label": "truth_assertion",
+    "slang_term": "deadass",
+    "normalized": "seriously",
+    "era": "2015",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The group chat went crazy over the highkey behavior.",
+    "label": "degree_modifier",
+    "slang_term": "highkey",
+    "normalized": "very much/openly",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "When My friend walked in it was pure snatched energy.",
+    "label": "compliment",
+    "slang_term": "snatched",
+    "normalized": "perfectly styled",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "That take is based and lowkey fire ngl.",
+    "label": "multi_slang",
+    "slang_term": "based|lowkey|fire|ngl",
+    "normalized": "",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She accused him of clout chasing.",
+    "label": "social_media",
+    "slang_term": "clout chasing",
+    "normalized": "seeking fame/attention",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He finessed his way in.",
+    "label": "social_act",
+    "slang_term": "finesse",
+    "normalized": "manipulate cleverly",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She walked in giving chaos.",
+    "label": "descriptor",
+    "slang_term": "giving chaos",
+    "normalized": "projecting chaotic energy",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Nobody told She that red flag was the vibe.",
+    "label": "relationship",
+    "slang_term": "red flag",
+    "normalized": "warning sign",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The comment section called it W and moved on.",
+    "label": "positive_sentiment",
+    "slang_term": "W",
+    "normalized": "win/victory",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "That story is cap.",
+    "label": "truth_assertion",
+    "slang_term": "cap",
+    "normalized": "lie",
+    "era": "2017",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Friendship goals right there.",
+    "label": "aspiration",
+    "slang_term": "goals",
+    "normalized": "aspirational",
+    "era": "2014",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The group chat went crazy over the core memory behavior.",
+    "label": "nostalgia",
+    "slang_term": "core memory",
+    "normalized": "unforgettable memory",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "They dropped 'green flag' and the crowd lost it.",
+    "label": "relationship",
+    "slang_term": "green flag",
+    "normalized": "positive sign",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "That clap back was savage.",
+    "label": "social_act",
+    "slang_term": "clapped back",
+    "normalized": "responded sharply",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Core memory just unlocked.",
+    "label": "nostalgia",
+    "slang_term": "core memory",
+    "normalized": "unforgettable memory",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Nothing was more no cap than that performance.",
+    "label": "truth_assertion",
+    "slang_term": "no cap",
+    "normalized": "honestly/for real",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Serving that energy all night.",
+    "label": "praise",
+    "slang_term": "serving",
+    "normalized": "presenting impressively",
+    "era": "2018",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The investor read the prospectus before committing funds.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "She updated her résumé with recent work experience.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "Everything about that moment screamed it.",
+    "label": "positive_sentiment",
+    "slang_term": "it",
+    "normalized": "exactly right",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She's a master at throwing shade.",
+    "label": "social_act",
+    "slang_term": "shade",
+    "normalized": "subtle insult",
+    "era": "2013",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "We move, no looking back.",
+    "label": "attitude",
+    "slang_term": "we move",
+    "normalized": "we continue forward",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Snatched and she knows it.",
+    "label": "compliment",
+    "slang_term": "snatched",
+    "normalized": "perfectly styled",
+    "era": "2016",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The shift in her attitude was clear.",
+    "label": "descriptor",
+    "slang_term": "shift",
+    "normalized": "energy change",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Everything about that moment screamed slay.",
+    "label": "praise",
+    "slang_term": "slay",
+    "normalized": "perform impressively",
+    "era": "2013",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Bruh she actually said it.",
+    "label": "exclamation",
+    "slang_term": "bruh",
+    "normalized": "dude/wow",
+    "era": "2015",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She was caught in her feelings all night.",
+    "label": "emotion",
+    "slang_term": "caught in her feelings",
+    "normalized": "overwhelmed by emotions",
+    "era": "2016",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The group chat went crazy over the caught in 4K behavior.",
+    "label": "exposure",
+    "slang_term": "caught in 4K",
+    "normalized": "caught red-handed",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "His coach honestly think goals is valid.",
+    "label": "aspiration",
+    "slang_term": "goals",
+    "normalized": "aspirational",
+    "era": "2014",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She stood him up? We move.",
+    "label": "attitude",
+    "slang_term": "we move",
+    "normalized": "we continue forward",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "This song is it.",
+    "label": "positive_sentiment",
+    "slang_term": "it",
+    "normalized": "exactly right",
+    "era": "2021",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "These vibes are unmatched.",
+    "label": "positive_sentiment",
+    "slang_term": "vibes",
+    "normalized": "good energy",
+    "era": "2016",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "My friend are fully in the drip era.",
+    "label": "fashion",
+    "slang_term": "drip",
+    "normalized": "stylish outfit",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She diagnosed him with main character syndrome.",
+    "label": "behavior_descriptor",
+    "slang_term": "main character syndrome",
+    "normalized": "self-centeredness",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "No cap I'm impressed.",
+    "label": "truth_assertion",
+    "slang_term": "no cap",
+    "normalized": "honestly/for real",
+    "era": "2017",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "That move was sus.",
+    "label": "behavior_descriptor",
+    "slang_term": "sus",
+    "normalized": "suspicious",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Soft life era activated.",
+    "label": "lifestyle",
+    "slang_term": "soft life",
+    "normalized": "comfortable/luxurious life",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Only good vibes today.",
+    "label": "positive_sentiment",
+    "slang_term": "vibes",
+    "normalized": "good energy",
+    "era": "2016",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "That class was brutal iykyk.",
+    "label": "exclusivity",
+    "slang_term": "iykyk",
+    "normalized": "if you know you know",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "I'm being delulu thinking he'll text.",
+    "label": "behavior_descriptor",
+    "slang_term": "delulu",
+    "normalized": "delusional",
+    "era": "2023",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The group chat went crazy over the the real ones behavior.",
+    "label": "loyalty",
+    "slang_term": "the real ones",
+    "normalized": "true/loyal people",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The group chat went crazy over the goals behavior.",
+    "label": "aspiration",
+    "slang_term": "goals",
+    "normalized": "aspirational",
+    "era": "2014",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "He's sending me with those jokes.",
+    "label": "humor",
+    "slang_term": "sending me",
+    "normalized": "making me laugh uncontrollably",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "No cap she looked amazing.",
+    "label": "truth_assertion",
+    "slang_term": "no cap",
+    "normalized": "honestly/for real",
+    "era": "2017",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Lowkey highkey impressed.",
+    "label": "degree_modifier",
+    "slang_term": "lowkey highkey",
+    "normalized": "both subtly and openly",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "When Her sister walked in it was pure it energy.",
+    "label": "positive_sentiment",
+    "slang_term": "it",
+    "normalized": "exactly right",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "You got the tickets? Bet.",
+    "label": "agreement",
+    "slang_term": "bet",
+    "normalized": "okay/agreed",
+    "era": "2016",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Nobody told Her sister that understood the room was the vibe.",
+    "label": "social_skill",
+    "slang_term": "understood the room",
+    "normalized": "read the situation correctly",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Don't catch feelings at a party.",
+    "label": "relationship",
+    "slang_term": "caught feelings",
+    "normalized": "developed romantic feelings",
+    "era": "2015",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The plot thickens again.",
+    "label": "humor",
+    "slang_term": "the plot thickens",
+    "normalized": "things are getting complicated",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Social media said it was we move and they were right.",
+    "label": "attitude",
+    "slang_term": "we move",
+    "normalized": "we continue forward",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Ngl the tea was bussin and I was dead laughing.",
+    "label": "multi_slang",
+    "slang_term": "ngl|tea|bussin|dead",
+    "normalized": "",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "I'm pressed for time today.",
+    "label": "urgency",
+    "slang_term": "pressed for time",
+    "normalized": "in a hurry",
+    "era": "2014",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The real ones stayed.",
+    "label": "loyalty",
+    "slang_term": "the real ones",
+    "normalized": "true/loyal people",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Everything about that moment screamed ate.",
+    "label": "praise",
+    "slang_term": "ate",
+    "normalized": "performed excellently",
+    "era": "2020",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "The real ones know.",
+    "label": "loyalty",
+    "slang_term": "the real ones",
+    "normalized": "true/loyal people",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Don't be an NPC, think for yourself.",
+    "label": "insult",
+    "slang_term": "NPC",
+    "normalized": "mindless person",
+    "era": "2022",
+    "sentiment_polarity": -1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He's been unbothered all week.",
+    "label": "attitude",
+    "slang_term": "unbothered",
+    "normalized": "completely indifferent",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He's been a snack since day one.",
+    "label": "compliment",
+    "slang_term": "snack",
+    "normalized": "attractive person",
+    "era": "2017",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "The museum exhibit opened to the public last weekend.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "That was the moment of the year.",
+    "label": "praise",
+    "slang_term": "the moment",
+    "normalized": "the peak moment",
+    "era": "2022",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "I have been on a unbothered streak lately.",
+    "label": "attitude",
+    "slang_term": "unbothered",
+    "normalized": "completely indifferent",
+    "era": "2017",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "Understood the vibe without being told.",
+    "label": "social_act",
+    "slang_term": "understood the vibe",
+    "normalized": "got the atmosphere",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She backed up her files to an external drive.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "He gave her a core memory.",
+    "label": "nostalgia",
+    "slang_term": "core memory",
+    "normalized": "unforgettable memory",
+    "era": "2021",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She was pressed for time.",
+    "label": "urgency",
+    "slang_term": "pressed for time",
+    "normalized": "in a hurry",
+    "era": "2014",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "He used 'let him cook' three times in one sentence.",
+    "label": "advice",
+    "slang_term": "let him cook",
+    "normalized": "let him finish/wait and see",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "He gave everyone the ick.",
+    "label": "relationship",
+    "slang_term": "ick",
+    "normalized": "sudden repulsion",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "She got gassed and went overboard.",
+    "label": "positive_sentiment",
+    "slang_term": "gassed",
+    "normalized": "overly hyped/flattered",
+    "era": "2018",
+    "sentiment_polarity": 1,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Villain era is actually healing.",
+    "label": "life_phase",
+    "slang_term": "villain era",
+    "normalized": "phase of not caring about others",
+    "era": "2022",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "Her sister said the vibe was giving on god.",
+    "label": "truth_assertion",
+    "slang_term": "on god",
+    "normalized": "I swear",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She enrolled in an online certification course.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "That reaction was completely extra.",
+    "label": "behavior_descriptor",
+    "slang_term": "extra",
+    "normalized": "exaggerated/over-the-top",
+    "era": "2013",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  },
+  {
+    "sentence": "We dropped 'that's it that's the tweet' and the crowd lost it.",
+    "label": "summary",
+    "slang_term": "that's it that's the tweet",
+    "normalized": "that sums it up",
+    "era": "2019",
+    "sentiment_polarity": 0,
+    "is_augmented": true,
+    "has_slang": true
+  },
+  {
+    "sentence": "She submitted the report before the deadline.",
+    "label": "no_slang",
+    "slang_term": "",
+    "normalized": "",
+    "era": "N/A",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": false
+  },
+  {
+    "sentence": "Body count conversation got awkward.",
+    "label": "relationship",
+    "slang_term": "body count",
+    "normalized": "number of romantic partners",
+    "era": "2018",
+    "sentiment_polarity": 0,
+    "is_augmented": false,
+    "has_slang": true
+  }
+]

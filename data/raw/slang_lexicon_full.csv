@@ -1,0 +1,148 @@
+term,normalized,category,sentiment_polarity,era,definition
+swag,style/confidence,fashion,0,2010,having cool style or confidence
+YOLO,you only live once,attitude,0,2011,you only live once; used to justify risky behavior
+bae,significant other/darling,relationship,0,2012,a term of endearment for a romantic partner
+feels,emotions,emotion,0,2012,strong emotions; an emotional reaction
+on fleek,perfectly done,praise,1,2014,perfectly executed or styled
+squad,friend group,social_group,0,2014,a close group of friends
+squad goals,ideal friendship group,aspiration,0,2014,a group of friends one aspires to be like
+basic,mainstream/unoriginal,insult,-1,2012,"unoriginal, following mainstream trends without individual style"
+thirsty,desperate for attention,behavior_descriptor,0,2012,desperately seeking attention or validation
+fomo,fear of missing out,emotion,0,2013,anxiety from fear of missing out on events
+shade,subtle insult,social_act,0,2013,subtle or indirect insult or disrespect
+throw shade,subtly insult,social_act,0,2013,to subtly insult or disrespect someone
+extra,exaggerated/over-the-top,behavior_descriptor,0,2013,being overly dramatic or exaggerated
+dead,extremely amused/shocked,exclamation,0,2014,an expression of dying of laughter or shock
+goals,aspirational,aspiration,0,2014,something or someone one aspires to be like
+lit,exciting/excellent,positive_sentiment,1,2015,"something extremely fun, exciting, or of high quality"
+fire,excellent,positive_sentiment,1,2014,something of very high quality
+salty,bitter/upset,negative_sentiment,-1,2013,feeling bitter or upset
+pressed,stressed/upset,negative_sentiment,-1,2015,to be stressed or angry
+cap,lie,truth_assertion,1,2017,a lie or falsehood
+no cap,honestly/for real,truth_assertion,1,2017,no lie; being completely honest
+bet,okay/agreed,agreement,1,2016,agreement or acknowledgment
+slaps,sounds excellent,positive_sentiment,1,2018,sounds really good (usually about music)
+bussin,extremely good,positive_sentiment,1,2020,"extremely good, often about food"
+rizz,charm/charisma,social_skill,0,2022,natural charm or ability to attract others
+mid,mediocre,negative_sentiment,-1,2021,"average, mediocre, unremarkable"
+sus,suspicious,behavior_descriptor,0,2020,suspicious or acting suspiciously
+simp,excessively devoted person,relationship,0,2019,someone who goes to extreme lengths for a romantic interest
+ghosting,suddenly ignoring,relationship,0,2015,cutting off all communication suddenly
+situationship,undefined relationship,relationship,0,2022,an undefined romantic arrangement more than friendship but less than a relationship
+talking stage,early dating phase,relationship,0,2020,the phase before officially dating
+ick,sudden repulsion,relationship,0,2022,a sudden feeling of disgust toward a romantic interest
+red flag,warning sign,relationship,0,2020,a warning sign of problematic behavior
+green flag,positive sign,relationship,0,2021,a positive indicator of good character
+clout,social influence,social_media,0,2016,"social influence or fame, especially online"
+stan,obsessive fan,fandom,0,2017,to be an obsessive fan; coined from Eminem's song
+tea,gossip,social_media,0,2017,gossip or interesting information
+receipts,evidence/proof,truth_assertion,1,2016,"proof or evidence, often screenshots"
+cancel culture,public boycotting,social_act,0,2018,the phenomenon of withdrawing support from public figures for offensive behavior
+woke,socially aware,social_awareness,0,2014,alert to social injustices
+deadass,seriously,truth_assertion,1,2015,completely serious; for real
+on god,I swear,truth_assertion,1,2018,I swear to God; used to emphasize sincerity
+bruh,dude/wow,exclamation,0,2015,"exclamation of disbelief, shock, or disappointment"
+flex,show off,social_act,0,2016,"to show off possessions, abilities, or status"
+drip,stylish outfit,fashion,0,2018,fashionable and stylish appearance
+doomscrolling,endlessly browsing bad news,digital_behavior,0,2020,obsessively scrolling through negative news
+delulu,delusional,behavior_descriptor,0,2023,"being delusional, often in a self-aware or humorous way"
+NPC,mindless person,insult,-1,2022,acts robotically or without original thought; non-player character
+touch grass,go outside,advice,0,2021,advice to log off and experience reality
+W,win/victory,positive_sentiment,1,2018,a win or positive outcome
+L,loss/failure,negative_sentiment,-1,2018,a loss or negative outcome
+based,admirably authentic,positive_sentiment,1,2020,acting authentically without caring about others' opinions
+lowkey,somewhat/quietly,degree_modifier,0,2014,subtly or secretly; to a moderate degree
+highkey,very much/openly,degree_modifier,0,2016,openly; to a high degree
+ngl,not going to lie,truth_assertion,1,2015,not gonna lie; signals honest admission
+fr,for real,truth_assertion,1,2016,for real; emphasizes sincerity
+glow up,positive transformation,transformation,0,2013,a significant positive transformation
+era,personal life phase,life_phase,0,2022,a defined phase or aesthetic period in someone's life
+vibe check,assess the mood,social_act,0,2019,assessing whether someone or something has the right energy
+slay,perform impressively,praise,1,2013,to look or perform impressively
+ate,performed excellently,praise,1,2020,to do something perfectly; left nothing to improve
+left no crumbs,left nothing to improve,praise,1,2021,performed so well nothing is left to critique
+main character,acting as protagonist,social_role,0,2020,acting as though you are the central hero of your own story
+understood the assignment,performed perfectly,praise,1,2021,meeting the moment exactly as required
+it's giving,it reminds me of,descriptor,0,2021,gives off the vibe or energy of something
+hits different,feels uniquely special,positive_sentiment,1,2019,"has a unique quality, often context-dependent"
+rent free,always on my mind,mental_state,0,2020,occupying your thoughts constantly without invitation
+periodt,period/end of discussion,emphasis,0,2019,"emphasizing a final, undeniable statement"
+caught feelings,developed romantic feelings,relationship,0,2015,unexpectedly developing romantic feelings
+gassed,overly hyped/flattered,positive_sentiment,1,2018,to be very excited or excessively complimented
+clapped back,responded sharply,social_act,0,2017,to respond sharply or wittily to an attack
+main character energy,protagonist energy,social_role,0,2021,carrying oneself as the central figure in a story
+unalive,die/kill (euphemism),euphemism,0,2021,euphemism to bypass content moderation filters
+caught in 4K,caught red-handed,exposure,0,2020,"caught doing something undeniable, as if on high-definition camera"
+vibe,atmosphere/feeling,descriptor,0,2015,the general mood or feeling of a place or person
+vibes,good energy,positive_sentiment,1,2016,positive energy or atmosphere
+no vibes,bad energy,negative_sentiment,-1,2018,an absence of positive energy
+not it,not good/wrong,negative_sentiment,-1,2019,something that is not right or not acceptable
+it,exactly right,positive_sentiment,1,2021,something that is exactly right or perfect
+lowkey snack,unexpectedly attractive,compliment,1,2018,someone who is attractively unexpectedly
+no thoughts head empty,mentally blank,humor,0,2020,state of having no active thoughts
+understood,I see/acknowledged,agreement,1,2021,sarcastically or genuinely acknowledging a situation
+soft life,comfortable/luxurious life,lifestyle,0,2022,"a life focused on comfort, ease, and avoiding stress"
+main character syndrome,self-centeredness,behavior_descriptor,0,2021,acting as if you are the most important person in every scenario
+villain era,phase of not caring about others,life_phase,0,2022,a phase of prioritizing oneself without apology
+healing era,recovery phase,life_phase,0,2022,a phase focused on emotional recovery and self-care
+unbothered,completely indifferent,attitude,0,2017,completely unaffected by drama or negativity
+the audacity,unbelievable nerve,exclamation,0,2017,expressing shock at someone's boldness or nerve
+I can't even,I'm overwhelmed,exclamation,0,2013,an expression of being overwhelmed or lost for words
+snatched,perfectly styled,compliment,1,2016,"perfectly shaped, toned, or styled"
+serving,presenting impressively,praise,1,2018,presenting or delivering something impressively
+body count,number of romantic partners,relationship,0,2018,the number of people one has been romantically or sexually involved with
+pick me,attention-seeking by criticizing others,behavior_descriptor,0,2018,someone who seeks validation by putting others down
+finesse,manipulate cleverly,social_act,0,2016,to obtain something through clever manipulation
+pressed for time,in a hurry,urgency,0,2014,to be in a hurry
+hot take,controversial opinion,opinion,0,2016,an opinion that is controversial or unpopular
+living rent free,always on my mind,mental_state,0,2020,occupying thoughts constantly without effort
+savage,brutally honest/cool,attitude,0,2014,"being bold, brutally honest, or impressively fearless"
+snack,attractive person,compliment,1,2017,an attractive person
+send it,go for it,encouragement,1,2018,to go all out; to do something without hesitation
+and I oop,oh no/surprising,exclamation,0,2019,expression of shock or when caught off guard
+sksksk,excited/panicking noise,exclamation,0,2019,"an expression of excitement or nervousness, associated with VSCO culture"
+understood the vibe,got the atmosphere,social_act,0,2021,correctly reading and matching the energy of a situation
+giving chaos,projecting chaotic energy,descriptor,0,2022,"giving off uncontrolled, chaotic energy"
+ate that up,loved it completely,praise,1,2021,to consume or appreciate something completely
+that's it that's the tweet,that sums it up,summary,0,2019,indicates that something is perfectly complete as stated
+ratio,received more criticism than support,social_media,0,2019,"when a reply gets more engagement than the original post, signaling disapproval"
+it do be like that,that's just how it is,acceptance,0,2018,resigned acknowledgment that something is what it is
+lowkey highkey,both subtly and openly,degree_modifier,0,2017,used humorously to mean both subtle and obvious
+caught in her feelings,overwhelmed by emotions,emotion,0,2016,being overwhelmed by one's own emotions
+sending me,making me laugh uncontrollably,humor,0,2020,causing someone to laugh uncontrollably
+core memory,unforgettable memory,nostalgia,0,2021,"a deeply meaningful memory, from Pixar's 'Inside Out'"
+the moment,the peak moment,praise,1,2022,"a peak, iconic or significant occurrence"
+shift,energy change,descriptor,0,2022,a noticeable change in energy or attitude
+we move,we continue forward,attitude,0,2021,moving past a setback without dwelling on it
+let him cook,let him finish/wait and see,advice,0,2022,let someone continue what they're doing without interruption
+understood the room,read the situation correctly,social_skill,0,2021,correctly reading the energy and expectations of a situation
+ate the whole runway,dominated the fashion show,fashion,0,2022,to completely dominate a fashion moment
+that's lowkey fire,that's subtly excellent,positive_sentiment,1,2019,something that is quietly excellent
+manifesting,wishing/visualizing into reality,belief,0,2020,the practice of attracting things into your life through positive thought
+living my best life,enjoying life fully,lifestyle,0,2016,experiencing life at its best
+it's not giving,it's not working,negative_sentiment,-1,2022,something is not delivering the intended effect
+pressed for no reason,upset without cause,behavior_descriptor,0,2020,being upset or angry without a valid cause
+understood assignment perfectly,executed flawlessly,praise,1,2021,performed or delivered exactly what was needed
+pressed about it,bothered by it,negative_sentiment,-1,2018,bothered or stressed about something
+era over,phase has ended,life_phase,0,2023,indicating that a particular phase of life has ended
+that ain't it chief,that's not right,negative_sentiment,-1,2018,expressing strong disapproval
+the real ones,true/loyal people,loyalty,0,2017,referring to the genuinely loyal people in one's life
+glow different,radiate uniquely,positive_sentiment,1,2022,to radiate a unique or special energy
+hyped,very excited,positive_sentiment,1,2015,extremely excited or enthusiastic
+lowkey obsessed,quietly very interested,degree_modifier,0,2017,being strongly interested in something without admitting it openly
+clout chasing,seeking fame/attention,social_media,0,2017,doing things solely to gain social media popularity
+the plot thickens,things are getting complicated,humor,0,2019,used when a situation becomes unexpectedly complicated or dramatic
+sleeping on,underrating/ignoring,social_act,0,2018,failing to appreciate or notice something great
+it's not that deep,it's not serious,dismissal,-1,2016,used to tell someone not to overthink something
+lowkey shook,quietly shaken/surprised,emotion,0,2018,quietly or subtly surprised or shaken
+shook,shocked/surprised,emotion,0,2016,shocked or profoundly surprised
+big yikes,very embarrassing/awkward,exclamation,0,2019,an expression of extreme secondhand embarrassment
+yikes,how embarrassing/awkward,exclamation,0,2015,an expression of mild to moderate awkwardness or embarrassment
+iykyk,if you know you know,exclusivity,0,2020,inside knowledge; only relatable to those who've experienced it
+oomf,one of my followers,social_media,0,2018,'one of my followers' on Twitter/social media
+feral,wildly unhinged/chaotic,behavior_descriptor,0,2020,"behaving in a wild or uncontrolled way, often humorously"
+mother,icon/queen,praise,1,2022,"a high compliment meaning iconic, the ultimate standard"
+ate her up,criticized/defeated her,competition,0,2021,to outperform or defeat someone completely
+era check,check which phase you're in,life_phase,0,2022,assessing which personal phase or era you're currently in
+pop off,go all out/do great,encouragement,1,2018,to perform exceptionally well; go wild
+clout goggles,seeing someone as attractive only for their fame,relationship,0,2018,perceiving someone as more attractive due to their clout or fame

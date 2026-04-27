@@ -1,7 +1,5 @@
 # Adaptive NLP — Internet Slang Understanding Pipeline
 
-> **Submitted for Academic Review | EMNLP 2026**
-
 A multi-task NLP baseline for classifying, detecting, normalizing, and continually learning internet slang across evolving time eras (2010–2023).
 
 ---

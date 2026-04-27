@@ -160,20 +160,3 @@ The 46-class label distribution is heavily skewed (e.g., *positive sentiment*: 1
 EWC constrains weight updates based on parameter importance (parameter-level protection); Replay directly rehearses past data (data-level protection). Their combination provides complementary anti-forgetting coverage.
 
 ---
-
-## Citation
-
-```bibtex
-@inproceedings{adaptive-nlp-2026,
-  title     = {Adaptive NLP: An End-to-End Pipeline for Continually Evolving Language},
-  booktitle = {Proceedings of EMNLP 2026},
-  year      = {2026},
-  note      = {Anonymous submission}
-}
-```
-
----
-
-## License
-
-This repository is released for academic review purposes only.
